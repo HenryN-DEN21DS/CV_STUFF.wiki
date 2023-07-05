@@ -4,7 +4,7 @@
 * 2023  Onboarding concept Feature driven Agile CDCI (Cloud) WOW (presenaties, NVWA (BIEG, DKVI, MCS), DRO, RDI, RVO.
 * 2023  Zoektocht naar de Data-Owner (presentatie OCI cloud solution Enterprise BI, NVWA BIEG).
 * 2022  Ghostwriter: Diverse presentaties van Dictu datadiensten (Datahub, DSWO en CDCI) tijdens de innovatiemiddagen. 
-* 2021  Leerlijn Data Solution Specialist in KWIV (Dictu Leren & Ontwikkelen)(openstelling in leerportal)  
+* 2021  Leerlijn Data Solution Specialist in KWIV (Dictu Leren & Ontwikkelen)(openstelling in leerportal) (https://www.rijksorganisatieodi.nl/kwiv) 
 * 2016  Oracle Exadata as OFSAA technology platform. (IT Central Station).
 * 2016  "We Were Able To Decommission Blade Servers, All Of Which Are Now Running On Exalogic "
        (https://www.itcentralstation.com/product_reviews/oracle-exalogic-review-37240-by-henry-niessen?tid=um-uca-post&id=oracle-exalogic-review-37240by- 
