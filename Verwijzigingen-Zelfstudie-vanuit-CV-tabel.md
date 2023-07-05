@@ -46,4 +46,4 @@
 * 2023 ARCGIS Platform (ESRI).
 * 2023 Terraform kennis en expertise.
 * 2023 Agile Virtual Desktop.
-* 2023 Gitlab Handbook - https://handbook.gitlab.com
+* 2023 Gitlab Handbook /documentation - https://handbook.gitlab.com / https://docs.gitlab.com/
