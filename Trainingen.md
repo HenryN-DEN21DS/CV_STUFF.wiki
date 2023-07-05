@@ -1,46 +1,46 @@
-Trainingen:
+# Trainingen:
 
-1994 Remote sensing (OU), Java Object-oriented Programming (OU), Lotus Domino (werkgroepplatform Lineaire Algebra OU), programmeren in HTML
-1997/1998 Oracle SQL, PL/SQL, Oracle Developer, UNIX (SCO)
-1999/2003/2006/2011 Oracle Designer, Oracle Warehouse Builder 3.x,.9.x,10.x/11.x
-1999 Oracle 7 DBA (beheer, tuning, back-up, netwerk, recovery, replicatie, distributed databases
-2003 Oracle 9 – New features for administrators (VPD, DataGuard, RAC, Logmining, DWH)
-2003 Oracle OLAP (Using OLAP, Program with OLAP DML)
-2006 DB2 UDB (DBA 1 (kernvaardigheden), 2 (advanced tuning)) (DB2 7.2.x Suse)
-2006 DB2 7.x hands-on voor Z/OS op Z990 IBM mainframe.
-2006/2012 OBIEE Server Architect/Designer/Administrator (10g, 11g)
-2010/2012 Structuur in communicatie (soft skills, Ciber), Time management met Outlook (soft skills, Ciber)
-2011 Exadata showcases en infrastructuur ins en outs (bij Oracle)
-2012 ODI hands-on masterclass (Oracle)
-2012 Oracle GoldenGate hands-on masterclass (Oracle)
-2012 Masterclass Oracle Enterprise Architecture 12c (Oracle)
-2014 Intake en Presentatievaardigheden
-2014 TOGAF, Archimate.
-2014 Bootcamp Bigdata en Oracle Endeca Datadiscovery
-2014 Workshop Oracle ZFS ZS3/4 (Exadata storage extension) (KPN initiatief)
-2015 Apex 5 workshop ss Rotterdam 
-2015 Bigdata bootcamp Rittman Consulting (Oracle Utrecht).
-2015 Oracle DBA Dag, essentials Oracle 12c in memory Database (Oracle Utrecht).
-2015 Workshop Exadata X5 techstack (essentials Oracle material on site VX, inhouse).
-2016 Big Data Discovery solutioin (BDA Light 4.31, 4.4, 4.5).
-2016 Oracle Fusion Middleware Experience 2016
-2016 Big Data Spatial and Graph knowledge sharing OGH (US Presentator) 
-2016 Hands-on workshop Oracle Big Data Spatial and Graph
-2016 Oracle DBA en SQL Celebration Day
-2018 CD/CI (ING CDAAS) Pipeline workshop (Git, Jenkins, Ansible)
-2019 IPC (ING Private Cloud) Architecture workshop.
-2019 Universal Automation Center (cloud scheduler) Workshop
-2019 Cybersecurity Workshops (Kali Linux techstack, offense and defense)
-2019 ING Private Cloud Bootcamp 2.0
-2020 Cognos Analytics 11.x Masterclasses.
-2020 Data Steward, ING-elearning all modules.
-2020 Masterclass migration on premise Netezza towards Oracle exadata DBAAS for DWH.
-2020 Azure Devops Workshop
-2021 Dictu Agile IT Architecture WOW 
-2021 SASViya 3,5 on prem, SASViya  4.x K8s
-2022 Data Security training Lowell (Germany, must)
-2022 Azure Cloud Datawarehouse
-2022 Denodo Data Virtualisatie Architect
-2023 Oracle Cloud Infra (OAS, OAC, ADW, Oracle Visual Builder Studio, ODI Marketplace)
-2023 Azure Cloud DSWO/ARGIS (Marketplace, SAAS, AVD, AAD, Subscription problematiek).
+* 1994 Remote sensing (OU), Java Object-oriented Programming (OU), Lotus Domino (werkgroepplatform Lineaire Algebra OU), programmeren in HTML
+* 1997/1998 Oracle SQL, PL/SQL, Oracle Developer, UNIX (SCO)
+* 1999/2003/2006/2011 Oracle Designer, Oracle Warehouse Builder 3.x,.9.x,10.x/11.x
+* 1999 Oracle 7 DBA (beheer, tuning, back-up, netwerk, recovery, replicatie, distributed databases
+* 2003 Oracle 9 – New features for administrators (VPD, DataGuard, RAC, Logmining, DWH)
+* 2003 Oracle OLAP (Using OLAP, Program with OLAP DML)
+* 2006 DB2 UDB (DBA 1 (kernvaardigheden), 2 (advanced tuning)) (DB2 7.2.x Suse)
+* 2006 DB2 7.x hands-on voor Z/OS op Z990 IBM mainframe.
+* 2006/2012 OBIEE Server Architect/Designer/Administrator (10g, 11g)
+* 2010/2012 Structuur in communicatie (soft skills, Ciber), Time management met Outlook (soft skills, Ciber)
+* 2011 Exadata showcases en infrastructuur ins en outs (bij Oracle)
+* 2012 ODI hands-on masterclass (Oracle)
+* 2012 Oracle GoldenGate hands-on masterclass (Oracle)
+* 2012 Masterclass Oracle Enterprise Architecture 12c (Oracle)
+* 2014 Intake en Presentatievaardigheden
+* 2014 TOGAF, Archimate.
+* 2014 Bootcamp Bigdata en Oracle Endeca Datadiscovery
+* 2014 Workshop Oracle ZFS ZS3/4 (Exadata storage extension) (KPN initiatief)
+* 2015 Apex 5 workshop ss Rotterdam 
+* 2015 Bigdata bootcamp Rittman Consulting (Oracle Utrecht).
+* 2015 Oracle DBA Dag, essentials Oracle 12c in memory Database (Oracle Utrecht).
+* 2015 Workshop Exadata X5 techstack (essentials Oracle material on site VX, inhouse).
+* 2016 Big Data Discovery solutioin (BDA Light 4.31, 4.4, 4.5).
+* 2016 Oracle Fusion Middleware Experience 2016
+* 2016 Big Data Spatial and Graph knowledge sharing OGH (US Presentator) 
+* 2016 Hands-on workshop Oracle Big Data Spatial and Graph
+* 2016 Oracle DBA en SQL Celebration Day
+* 2018 CD/CI (ING CDAAS) Pipeline workshop (Git, Jenkins, Ansible)
+* 2019 IPC (ING Private Cloud) Architecture workshop.
+* 2019 Universal Automation Center (cloud scheduler) Workshop
+* 2019 Cybersecurity Workshops (Kali Linux techstack, offense and defense)
+* 2019 ING Private Cloud Bootcamp 2.0
+* 2020 Cognos Analytics 11.x Masterclasses.
+* 2020 Data Steward, ING-elearning all modules.
+* 2020 Masterclass migration on premise Netezza towards Oracle exadata DBAAS for DWH.
+* 2020 Azure Devops Workshop
+* 2021 Dictu Agile IT Architecture WOW 
+* 2021 SASViya 3,5 on prem, SASViya  4.x K8s
+* 2022 Data Security training Lowell (Germany, must)
+* 2022 Azure Cloud Datawarehouse
+* 2022 Denodo Data Virtualisatie Architect
+* 2023 Oracle Cloud Infra (OAS, OAC, ADW, Oracle Visual Builder Studio, ODI Marketplace)
+* 2023 Azure Cloud DSWO/ARGIS (Marketplace, SAAS, AVD, AAD, Subscription problematiek).
 
