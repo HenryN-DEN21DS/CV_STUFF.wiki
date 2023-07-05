@@ -4,4 +4,7 @@ Welcome to the CV_STUFF wiki!
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Verwijzigingen-Zelfstudie-vanuit-CV-tabel
 
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/304ec67e-ea43-44c4-9285-e34fbc38aeca)
-* Schets Feature driven Agile CDCI WOW
+* Schets Feature driven Agile CDCI WOW (FDA_CDCI_WOW).
+
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/1e18480f-82a3-4720-9c5f-932bd675bae3)
+* Schets Mastery on boardingsproces "Feature driven Agile CDCI WOW" (FDA_CDCI_WOW).
