@@ -11,3 +11,5 @@ Teasers
 
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/1e18480f-82a3-4720-9c5f-932bd675bae3)
 * Schets Mastery on boardingsproces "Feature driven Agile CDCI WOW" (FDA_CDCI_WOW).
+
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/2a56c505-83dd-4495-a0a6-51f8690f6fe2)
