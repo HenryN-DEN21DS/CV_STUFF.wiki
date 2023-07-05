@@ -1,8 +1,10 @@
 # Publikaties en presentaties voor een groter publiek (zowel digitaal als fysiek).
 
-* 2023  
-* 2023
-* 2021  
+* 2023  Azure Dataplatform Masteryplan Isatis Data Solutions Unit (MUD, Coorperate Tennant, Creeren van Business Value)
+* 2023  Onboarding concept Feature driven Agile CDCI (Cloud) WOW (presenaties, NVWA (BIEG, DKVI, MCS), DRO, RDI, RVO.
+* 2023  Zoektocht naar de Data-Owner (presentatie OCI cloud solution Enterprise BI, NVWA BIEG).
+* 2022  Ghostwriter: Diverse presentaties van Dictu datadiensten (Datahub, DSWO en CDCI) tijdens de innovatiemiddagen. 
+* 2021  Leerlijn Data Solution Specialist in KWIV (Dictu Leren & Ontwikkelen)(openstelling in leerportal)  
 * 2016  Oracle Exadata as OFSAA technology platform. (IT Central Station).
 * 2016  "We Were Able To Decommission Blade Servers, All Of Which Are Now Running On Exalogic "
        (https://www.itcentralstation.com/product_reviews/oracle-exalogic-review-37240-by-henry-niessen?tid=um-uca-post&id=oracle-exalogic-review-37240by- 
