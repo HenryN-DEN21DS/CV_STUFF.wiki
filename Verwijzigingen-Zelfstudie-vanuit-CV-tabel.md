@@ -42,7 +42,7 @@
 * 2021 JFrog Platform Architecture
 * 2022 MLFlow/MLops CDCI Datascience
 * 2022 Docker Containerization Cookbook
-* 2022 Gitlab Incubation Engineering (di
+* 2022 Gitlab Incubation Engineering (https://gitlab.com/gitlab-org/incubation-engineering/mlops)
 * 2023 ARCGIS Platform (ESRI).
 * 2023 Terraform kennis en expertise.
 * 2023 Agile Virtual Desktop.
