@@ -33,6 +33,7 @@
 * 2016 Big Data Spatial and Graph knowledge sharing OGH (US Presentator) 
 * 2016 Hands-on workshop Oracle Big Data Spatial and Graph
 * 2016 Oracle DBA en SQL Celebration Day
+* 2018 Bank Compliancy trainingen voor Chapterlead (20), 
 * 2018 CD/CI (ING CDAAS) Pipeline workshop (Git, Jenkins, Ansible)
 * 2019 IPC (ING Private Cloud) Architecture workshop.
 * 2019 Universal Automation Center (cloud scheduler) Workshop
