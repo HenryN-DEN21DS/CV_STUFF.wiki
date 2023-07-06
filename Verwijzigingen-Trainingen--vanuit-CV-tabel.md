@@ -9,6 +9,7 @@
 * 1999 Oracle 7 DBA (beheer, tuning, back-up, netwerk, recovery, replicatie, distributed databases
 * 2003 Oracle 9 – New features for administrators (VPD, DataGuard, RAC, Logmining, DWH)
 * 2003 Oracle OLAP (Using OLAP, Program with OLAP DML)
+* 2004 Exin: ITIL essentials
 * 2006 DB2 UDB (DBA 1 (kernvaardigheden), 2 (advanced tuning)) (DB2 7.2.x Suse)
 * 2006 DB2 7.x hands-on voor Z/OS op Z990 IBM mainframe.
 * 2006/2012 OBIEE Server Architect/Designer/Administrator (10g, 11g)
