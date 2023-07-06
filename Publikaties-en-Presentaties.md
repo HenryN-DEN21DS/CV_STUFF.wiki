@@ -16,4 +16,3 @@
 * 2012   Ghostwriter: BI projecten Ciber NL voor Ciber International voor de Gartner BI Summit
 * 2004   Gartner BI Summit, Chicago, Unique Datawarehouse in Oracle and Business Objects.
 
-![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/354c22fd-672d-4d3e-844b-c7df1c73a22b)
