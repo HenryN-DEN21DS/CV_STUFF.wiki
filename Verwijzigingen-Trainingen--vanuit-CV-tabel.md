@@ -4,7 +4,9 @@
 * 1985 Biohazard (Bio engineering en genetic altering (Virussen en bacterie)
 * 1994 Remote sensing (OU), Java Object-oriented Programming (OU), Lotus Domino (werkgroepplatform Lineaire Algebra OU), programmeren in HTML
 * 1996 Multi-Level Marketing (Herbalife)
+* 1997
 * 1997/1998 Oracle SQL, PL/SQL, Oracle Developer, UNIX (SCO)
+* 1998 TMap Testmanager
 * 1999/2003/2006/2011 Oracle Designer, Oracle Warehouse Builder 3.x,.9.x,10.x/11.x
 * 1999 Oracle 7 DBA (beheer, tuning, back-up, netwerk, recovery, replicatie, distributed databases
 * 2003 Oracle 9 – New features for administrators (VPD, DataGuard, RAC, Logmining, DWH)
