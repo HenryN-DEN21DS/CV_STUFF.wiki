@@ -806,7 +806,7 @@ table.MsoTable15Grid1LightAccent4LastCol
 
 
 
-Operating Systems | Microsoft   Windows (workstations, Server), UNIX, Linux, ZOS/GCOS (mainframe OS)
+Operating Systems | Microsoft Windows (workstations, Server), UNIX, Linux, AIX, ZLinux, ZOS/GCOS (mainframe OS)
 -- | --
 Databases | Oracle   Warehouse Builder, Oracle Data Integrator (ODI) 10, 11, 12c , Microsoft DTS,   Business Objects Data Integrator, Informatica PowerCenter, SAS 6 (ETL),   Oracle GoldenGate (OGG)   Business   Objects (v 4-6), Business Objects Webi (v 5-6), Business Objects XI, Crystal   Reports (8-10), Crystal Reports XI, Cognos Impromptu, Cognos 8    Reporting,   Cognos 8 Framework Modelling, Oracle Discoverer, Oracle Application Express   (HTML DB), Oracle Workflow, Oracle BI Suite, Oracle Reports, Microsoft Excel,   SAS 6 (Frontend), BIApplications,    Oracle (v   7-9), Oracle 10g -11c, Oracle 12,18,19 CDB/PDB, SQL Server 7-2000, SQL Server   2005, 2016, DB2, Sybase IQ, Informix, MySQL, MAXDB, SOLID, NSF (Lotus Notes),   MS Access, Postgress. Mongo DB, Firebird, Essbase
 Solutions | SAP/SAPBW,   Oracle e-Business Suite, Exact (op Oracle, sqlserver), JDE, Oracle Health   Care Apps. OFSAA Siebel, Clear, SNON, Oracle HFM/EPM
