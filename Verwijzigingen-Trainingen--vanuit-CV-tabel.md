@@ -1,6 +1,7 @@
 # Trainingen:
 
-* 1984 Radionucliden 
+* 1984 Radionucliden (training isotopen te gebruiken in wetenschappelijk onderzoek).
+* 1985 
 * 1994 Remote sensing (OU), Java Object-oriented Programming (OU), Lotus Domino (werkgroepplatform Lineaire Algebra OU), programmeren in HTML
 * 1997/1998 Oracle SQL, PL/SQL, Oracle Developer, UNIX (SCO)
 * 1999/2003/2006/2011 Oracle Designer, Oracle Warehouse Builder 3.x,.9.x,10.x/11.x
