@@ -20,8 +20,8 @@
 * 2012 ODI hands-on masterclass (Oracle)
 * 2012 Oracle GoldenGate hands-on masterclass (Oracle)
 * 2012 Masterclass Oracle Enterprise Architecture 12c (Oracle)
-* 2014 Intake en Presentatievaardigheden
-* 2014 TOGAF, Archimate.
+* 2014 Intake en Presentatievaardigheden (VX Company must)
+* 2014 TOGAF, Archimate (VX Company must, vanwege funktie Senior Solution Architect)
 * 2014 Bootcamp Bigdata en Oracle Endeca Datadiscovery
 * 2014 Workshop Oracle ZFS ZS3/4 (Exadata storage extension) (KPN initiatief)
 * 2015 Apex 5 workshop ss Rotterdam 
