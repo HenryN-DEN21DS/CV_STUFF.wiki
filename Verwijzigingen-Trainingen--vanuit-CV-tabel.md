@@ -9,6 +9,8 @@
 * 1998 TMap Testmanager
 * 1999/2003/2006/2011 Oracle Designer, Oracle Warehouse Builder 3.x,.9.x,10.x/11.x
 * 1999 Oracle 7 DBA (beheer, tuning, back-up, netwerk, recovery, replicatie, distributed databases
+* 2000 Oracle Certified Professional: DBA Certification Exa Guide
+* 2000 Oracle Certified Professional: Application Developer Certification Exa Guide
 * 2003 Oracle 9 – New features for administrators (VPD, DataGuard, RAC, Logmining, DWH)
 * 2003 Oracle OLAP (Using OLAP, Program with OLAP DML)
 * 2004 Exin: ITIL essentials
