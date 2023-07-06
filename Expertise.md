@@ -814,7 +814,7 @@ Methoden | CDM, Oracle   Warehouse Method, ITIL, PRINCE2, DSDM, Ciber Project Fr
 Tools en applicaties | Oracle   Enterprise Manager, TOAD for Oracle, Oracle SQL Developer, SQL    Navigator   (Quest), Tuning tools, JCS Scheduling, Embarcadero Change Manager, MS Visual   Studio, Microsoft Orchestrator (SystemCenter), AA 10-11, Designer 2000,   Forms, Microsoft Visio, spotfire, Jdeveloper, DevOps Azure
 OLAP | Cognos   Powerplay, Cognos 8 Analyses, Oracle OLAP Services, Oracle Express, ROLAP,   Business Ojects, Crystal Reports (SAP), OBIEE, OVD, Qlik Sense
 Programmeertalen | SQL, T-SQL, PL/SQL, VBA, JavaScript,   C/C++, TCL/OMB+, Cobol, ASP/JSP, Groovy, Yaml, HTML, Java, PHP, XML, OS Shell   Scripting
-Focus | Data   Warehousing/ETL, Business Intelligence, BSC/BPM/Business processen, ERPs,  Source Apps in General
+Focus | Data   Warehousing/ETL, Business Intelligence, BSC/BPM/Business processen, ERPs,  Source Apps in General, Data Science, AI/ML, CI/CD
 Functies | Solution Architect, Architect,   Chapter Lead, Projectmanagement, Auditing, Change Management, Business   Consultancy, Informatieanalyse & Ontwerp, DWH/ETL Ontwikkeling, BI   Ontwikkeling, Tuning & Optimalisatie, Beheer
 Domeinkennis | Overheid, medisch – maatschappelijke   zorg, Onderwijs, Banking (domestic, core, collections), Financiele   dienstverlening, Logistiek/handel/industrie, Detailhandel, Milieu
 
