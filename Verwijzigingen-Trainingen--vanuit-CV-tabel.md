@@ -22,17 +22,17 @@
 * 2012 Masterclass Oracle Enterprise Architecture 12c (Oracle)
 * 2014 Intake en Presentatievaardigheden (VX Company must)
 * 2014 TOGAF, Archimate (VX Company must, vanwege funktie Senior Solution Architect)
-* 2014 Bootcamp Bigdata en Oracle Endeca Datadiscovery
+* 2014 Bootcamp Bigdata en Oracle Endeca Datadiscovery (VX Company, Innovatie initiatief)
 * 2014 Workshop Oracle ZFS ZS3/4 (Exadata storage extension) (KPN initiatief)
-* 2015 Apex 5 workshop ss Rotterdam 
-* 2015 Bigdata bootcamp Rittman Consulting (Oracle Utrecht).
-* 2015 Oracle DBA Dag, essentials Oracle 12c in memory Database (Oracle Utrecht).
+* 2015 Apex 5 workshop SS Rotterdam (NL.OUG)
+* 2015 Bigdata bootcamp Rittman Consulting (Oracle Utrecht, (NL.OUG).
+* 2015 Oracle DBA Dag, essentials Oracle 12c in memory Database (Oracle Utrecht, (NL.OUG)).
 * 2015 Workshop Exadata X5 techstack (essentials Oracle material on site VX, inhouse).
 * 2016 Big Data Discovery solutioin (BDA Light 4.31, 4.4, 4.5).
-* 2016 Oracle Fusion Middleware Experience 2016
-* 2016 Big Data Spatial and Graph knowledge sharing OGH (US Presentator) 
-* 2016 Hands-on workshop Oracle Big Data Spatial and Graph
-* 2016 Oracle DBA en SQL Celebration Day
+* 2016 Oracle Fusion Middleware Experience 2016 (NL.OUG)
+* 2016 Big Data Spatial and Graph knowledge sharing (US Presentator) (NL.OUG)
+* 2016 Hands-on workshop Oracle Big Data Spatial and Graph (NL.OUG)
+* 2016 Oracle DBA en SQL Celebration Day (NL.OUG)
 * 2018 Bank Compliancy trainingen voor Chapterlead (20), IRisk assessements Proficient Level
 * 2018 CD/CI (ING CDAAS) Pipeline workshop (Git, Jenkins, Ansible)
 * 2019 IPC (ING Private Cloud) Architecture workshop.
