@@ -41,7 +41,7 @@
 * 2019 ING Private Cloud Bootcamp 2.0
 * 2020 Cognos Analytics 11.x Masterclasses.
 * 2020 Data Steward, ING-elearning all modules.
-* 2020 Burnout Preventie (2 dagdelen)
+* 2020 Burnout Preventie voor Leidinggevenden (2 dagdelen)
 * 2020 Masterclass migration on premise Netezza towards Oracle exadata DBAAS for DWH.
 * 2020 Azure Devops Workshop
 * 2021 Dictu Agile IT Architecture WOW 
