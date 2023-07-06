@@ -52,6 +52,4 @@
 * 2023 Oracle Cloud Infra (OAS, OAC, ADW, Oracle Visual Builder Studio, ODI Marketplace)
 * 2023 Azure Cloud DSWO/ARGIS (Marketplace, SAAS, AVD, AAD, Subscription problematiek).
 
-![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/3c44a35e-125e-4f96-a4c0-f4921963dbd1)
-
 
