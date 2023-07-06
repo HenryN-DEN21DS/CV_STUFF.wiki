@@ -1,5 +1,6 @@
 # Trainingen:
 
+* 1984 Radionucliden 
 * 1994 Remote sensing (OU), Java Object-oriented Programming (OU), Lotus Domino (werkgroepplatform Lineaire Algebra OU), programmeren in HTML
 * 1997/1998 Oracle SQL, PL/SQL, Oracle Developer, UNIX (SCO)
 * 1999/2003/2006/2011 Oracle Designer, Oracle Warehouse Builder 3.x,.9.x,10.x/11.x
@@ -43,4 +44,7 @@
 * 2022 Denodo Data Virtualisatie Architect
 * 2023 Oracle Cloud Infra (OAS, OAC, ADW, Oracle Visual Builder Studio, ODI Marketplace)
 * 2023 Azure Cloud DSWO/ARGIS (Marketplace, SAAS, AVD, AAD, Subscription problematiek).
+
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/3c44a35e-125e-4f96-a4c0-f4921963dbd1)
+
 
