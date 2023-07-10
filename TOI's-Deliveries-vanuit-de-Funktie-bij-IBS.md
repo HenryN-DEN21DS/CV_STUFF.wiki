@@ -4,7 +4,13 @@
 3a) Working on Azure Dataplatform as mastery template for ...... CDCI Devops Azure driven
 3b) The same in the OCI environment as mastery template ..... Feature driven CDCI Devops in Oracle Visual Builder Studio. De business value translated in features are key.
 3c) The knowledge and skills for 3a and 3b will be translated into the mastery program of the Data solutionists of my unit. So that also delivery can kick in, if needed or wanted. 
-4) Togaf 10 and Archimate 3.2 release, abstracted for practical usage: some additions and perspective maintenance of ideas. 
+4) Togaf 10 and Archimate 3.2 release, abstracted for practical usage: some additions and perspective maintenance of ideas.
+5) CDCI Workshops NVWA (juni, juli, augustus 2023) o.a embedden en motivatie voor leidinggevenden m.b.t compliancy en innovatie principles.
+SAFE 6.o en IRAM 2 spelen een grote rol. 
+
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/ef7463cb-e2dc-4d91-8950-dd633b1a6f24)
+Screenshot 1: SAFE 6.0 WOW
+
 # TOI's in 2022
 1) SASViya on K8S (CDCI, GPU)
 2) Agile CICD WOW 
@@ -13,7 +19,7 @@
 5) Incubation engineering in GIT/GITLAB Stack (MLops/MLflow, Itarative IA, K8s, Docker pipeline).
 
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/61ab5676-d2e0-4f70-a684-7af07a8c2a6f)
-Screensho 1: Schema voor de virtuele resource aligment GPU instance voor 2 data science omgevingen op Oracle PCA platform
+Screenshot 2: Schema voor de virtuele resource aligment GPU instance voor 2 data science omgevingen op Oracle PCA platform
 
 # TOI's in 2021
 1) Spawning RPA / IPA Solutions
