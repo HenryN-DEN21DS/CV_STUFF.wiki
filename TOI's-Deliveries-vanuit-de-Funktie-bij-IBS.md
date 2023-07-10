@@ -1,5 +1,10 @@
+# Delivables in 2023
+1) Azure Dataplatform IBS plus MUD infrastructuur (CDCI Feature driven) (SLIM project)
+2) OCI Dataplatform IBS plus MUD infrastructuur (CDCI Feature driven) (SLIM project)
+3) AWS Dataplatform IBS plus MUD infrastructuur (CDCI Feature driven) (SLIM project)
+
 # TOI's in 2023
-1) CDCI Oracle Cloud (Terraform, OBS, Infra as code), 
+1) CDCI Oracle Cloud (Terraform, OBS, Infra as code) initiatieven !.
 2) Azure Cloud GIS/ML systems (Infra as Code).
 3a) Working on Azure Dataplatform as mastery template for ...... CDCI Devops Azure driven
 3b) The same in the OCI environment as mastery template ..... Feature driven CDCI Devops in Oracle Visual Builder Studio. De business value translated in features are key.
