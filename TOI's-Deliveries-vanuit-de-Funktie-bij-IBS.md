@@ -11,6 +11,10 @@
 3) Kafka technologie and Studies
 4) Data Virtualisatie as Datahub (Denodo etc). 
 5) Incubation engineering in GIT/GITLAB Stack (MLops/MLflow, Itarative IA, K8s, Docker pipeline).
+
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/61ab5676-d2e0-4f70-a684-7af07a8c2a6f)
+Schema voor de virtuele resource aligment GPU voor 2 data science omgevingen op Oracle PCA platform
+
 # TOI's in 2021
 1) Spawning RPA / IPA Solutions
 2) Solution Architecture oppertunities
@@ -24,4 +28,3 @@ Coaching en guiden YP's
 IBS in general:
 Knowledge of Oracle Technology necessary for BI/Bigdata. Exadata (V2, X2, X3, X4, X6), Exalogic (X4), Exalytic (X4, T5), BDA (X4). BDD, Endeca, Oracle BIA, Oracle Warehouse Builder 3.0-11.2.0.4, Oracle Data-Integrator 11, 12. Oracle Healthcare Warehouse foundation (5, 6 {OHADI 2, 3}) Oracle Translational Research Center (ODI SCE 2.xx, 3.00, 3.01, 3.021), Oracle OFSAA 7-8, OBIEE 10-12, Siebel, JD Edwards, JD Edwards BIA/DWH. Hadoop cloudera/hortonworks ecosystem, Marklogic
 
-![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/61ab5676-d2e0-4f70-a684-7af07a8c2a6f)
