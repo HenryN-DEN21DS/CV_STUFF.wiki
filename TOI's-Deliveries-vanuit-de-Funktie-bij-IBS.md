@@ -13,7 +13,7 @@
 5) Incubation engineering in GIT/GITLAB Stack (MLops/MLflow, Itarative IA, K8s, Docker pipeline).
 
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/61ab5676-d2e0-4f70-a684-7af07a8c2a6f)
-Schema voor de virtuele resource aligment GPU voor 2 data science omgevingen op Oracle PCA platform
+Screensho 1: Schema voor de virtuele resource aligment GPU instance voor 2 data science omgevingen op Oracle PCA platform
 
 # TOI's in 2021
 1) Spawning RPA / IPA Solutions
