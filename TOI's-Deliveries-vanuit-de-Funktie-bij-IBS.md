@@ -22,7 +22,7 @@ Screensho 1: Schema voor de virtuele resource aligment GPU instance voor 2 data 
 Coaching en guiden YP's
 - Short Activities 2017:
 1) ING / DEI: reconfig ODI repos for DDT environment red square.
-2) Big Ecommerce player, technical debugging OWB repos/OMB scripting migrating to exadata.
+2) Big Ecommerce player (Wehkamp), technical debugging OWB repos/OMB scripting migrating to exadata.
 3) Rehosting oracle TRC Stack 3.024 EMC Rotterdam.
 
 IBS in general:
