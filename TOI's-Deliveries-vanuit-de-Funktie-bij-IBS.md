@@ -1,4 +1,4 @@
-# TOI's in 2023,
+# TOI's in 2023
 1) CDCI Oracle Cloud (Terraform, OBS, Infra as code), 
 2) Azure Cloud GIS/ML systems (Infra as Code).
 3a) Working on Azure Dataplatform as mastery template for ...... CDCI Devops Azure driven
