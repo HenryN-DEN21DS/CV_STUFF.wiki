@@ -49,3 +49,4 @@
 * 2023 Agile Virtual Desktop.
 * 2023 Gitlab Handbook /documentation - https://handbook.gitlab.com / https://docs.gitlab.com/
 * 2023 Wegwijzer voor methoden bij enterprise architectuur - Best_practice - (TOGAF, IAF, DYA, Archimate, NORA)
+* 2023 DataVault 2.0 
