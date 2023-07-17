@@ -11,7 +11,7 @@
 * 1999 Oracle 7 DBA (beheer, tuning, back-up, netwerk, recovery, replicatie, distributed databases
 * 2000 Oracle Certified Professional: DBA Certification Exa Guide
 * 2000 Oracle Certified Professional: Application Developer Certification Exa Guide
-* 2003 Oracle 9 – New features for administrators (VPD, DataGuard, RAC, Logmining, DWH)
+* 2003 Oracle 9 – New features for administrators (VPD, DataGuard, RAC, Logmining, DWH, partitioning)
 * 2003 Oracle OLAP (Using OLAP, Programming with OLAP DML)
 * 2004 Exin: ITIL essentials
 * 2006 DB2 UDB (DBA 1 (kernvaardigheden), 2 (advanced tuning)) (DB2 7.2.x Suse)
