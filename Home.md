@@ -5,6 +5,7 @@ Welcome to the wiki CV_STUFF in the cloud !
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Publikaties-en-Presentaties
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Expertise 
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/TOI's-Deliveries-vanuit-de-Funktie-bij-IBS 
+* https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Digitale-boekenclub-%E2%80%90-ekindle-%E2%80%90* * 
 
 Teasers
 
