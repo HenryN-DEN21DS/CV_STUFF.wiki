@@ -39,7 +39,7 @@
 * 2021 Oracle 19c Multitenant (Kindle Ebook Edition), Author: Tanveer A.
 * 2021 Oracle 19c Exadata (Kindle Ebook Edition), Author: Tanveer A.
 * 2021 DAMA DMBOK2, second edition 2017 
-* 2021 Jumpstart Snowflake, Jumpstart Snowflake: A Step-by-Step Guide to Modern Cloud Analytics (2020).
+* 2021 Jumpstart Snowflake: A Step-by-Step Guide to Modern Cloud Analytics (2020).
 * 2021 JFrog Platform Architecture
 * 2022 MLFlow/MLops CDCI Datascience
 * 2022 Docker Containerization Cookbook
