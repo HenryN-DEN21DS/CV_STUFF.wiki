@@ -23,6 +23,14 @@ Mrt 2022 Cyberattack Russia, 3 maanden externen stil. Daarna compleet herbouw ou
 
 <b>Dictu 2021 - 2023 Data Solution Architect (Dictu Data Services) </b>
 <BR><BR>
+Dictu Data Diensten (DDS) was een complete nieuwe club die diverse opdrachten had binnen gesleept en ook via reorganisatie groeistuipen had.
+M.n. het regievoerende kader bleek niet de mastery te bezitten om een "data driven" Dictu service te kunnen opzetten. Funding, uren approval en 
+verantwoordelijkheid nemen bleek vaker problematisch. Dit leidde voor mij tot een resource planning knelpunt na knelpunt. Academisch geschoolden 
+blijken nogal vreemde ideen te hebben m.b.t. schaarse resources. Anyway.
+<BR><BR>
+![Projecs_dictu_2023_weekly](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/5d990b4f-abe8-4d7e-93a4-dec1125e061b)
+Gemiddelde project en beheer topics focus, snapshot juni/july 2023/. Dit zorgde regelmatig tot approval vertragingen en andere additionele stress.
+<BR><BR>
 Gedurende mijn periode bij dictu heb ik 2 PSA's en 9 Agile Architectuur Produkten naar het architectuur loket en board gebracht. De on prem
 c.q. private cloud platforms werden met de IAM dictu building blocks uitgerust. 
 ![DICTU_IAM_IDP_Building blocks](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/bd3976c6-3fad-4140-948a-62cefd93b467)
