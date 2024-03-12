@@ -4,7 +4,6 @@ Welcome to the wiki CV_STUFF in the cloud !
 
 Aktuelle ontwikkeling IAM uitdiepen .
 
-<BR>
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Verwijzigingen-Trainingen--vanuit-CV-tabel
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Verwijzigingen-Zelfstudie-vanuit-CV-tabel
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Publikaties-en-Presentaties
