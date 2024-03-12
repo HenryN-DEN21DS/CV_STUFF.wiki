@@ -66,3 +66,5 @@ Data Soluton Architect zowel in Project als later in de lijn (sept - dev 2023).
 ![2023_IIQ_IAM_IDP_Solution](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/d6e6eb5e-b5a4-4830-950c-5e6017bed93a)
 * Schets Usage of Kerberos, AID en IIQ to create an start/POC for a enterprise solution. UWV Datafabriek platform bestaande uit Database en Power Bi platform als succesvolle pilot. _**Problem governmental planning**_ Kerberos tooling will be deployed at the beginning of 2026. (Oct-Dec 2023).
 <BR><BR>
+Valideren en aanpassen HLD, Chasen m.b.t Pilot akties, feasibility studie en validatie van eerder werk Lead Solution Architect, oplossingen voor knelpunten (m.n. de fine grain privileges ordening, toewijzinng naar rol en promotie naar domain level) bleken problematisch. Proces priv naar technische invulling bleek heel moeizame vorderingen te maken). Ticket Concept en delen van duties tussen sailpoint en AD lastig. Zowel voor de gebruikers, beheerders als de applicatiesystemen.  
+<BR><BR>
