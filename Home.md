@@ -16,7 +16,7 @@ Teasers
 * Schets Mastery on boardingsproces "Feature driven Agile CDCI WOW" (FDA_CDCI_WOW).
 
 <b> IID/IAM/IDP solutions in the field </b>
-<br>
+<BR><BR>
 ![2022_NCG_B2B_Propasal](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/74c94c67-6c46-4062-b9fd-775e7f84244f)
 * Schets NCG DWH in de Azure cloud. IAM/IDP Access via subscription and identity discovery, authorisation using AAD B2B features. Purpose made Data delivery via MFT/SFTP Services obsolete and make it possible for subscription holders to see and analyse the data you normally get delivered. 
 
