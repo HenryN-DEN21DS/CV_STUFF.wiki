@@ -1,5 +1,5 @@
 <b> IID/IAM/IDP solutions in the field </b>
-<BR>
+<BR><BR>
 
 **ING 2018 - 2020  Chapterlead**
 
@@ -13,7 +13,7 @@ ITRMP / IRAM2 dashboard. (SOLL /IST Matrix maintenance (funktie/ rollen / fine g
 Security Audit (CAS) evidence delivery. Beheer UAM/IAM (Aveksa) van de BI applicatiesystemen, Robotics, mensen 
 Escalatie traject Authorisatie van Robot Accounts in het domestic domain (ING regels DNB).
 Data/informatie "in transit" altijd encrypted zowel SFTP als Data verkeer over TCP/IP. Encrypted connections, TLS 
-
+<BR><BR>
 **2017 - 2023 Lowell (Essen Duitsland) (vanaf de 2020 "private cloud Vodaphone Frankfurt). **
 (Project "Palmira one Bi") 
 
