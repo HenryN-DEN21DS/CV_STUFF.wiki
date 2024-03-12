@@ -1,7 +1,7 @@
 <b> IID/IAM/IDP solutions in the field </b>
 <BR><BR>
 
-**ING 2018 - 2020  Chapterlead**
+<b>ING 2018 - 2020  Chapterlead </b>
 
 ITRMP / IRAM2 dashboard. (SOLL /IST Matrix maintenance (funktie/ rollen / fine grain) (vast format voor CDAAS)
 2020 delegated Data Owner Tribe Achterstanden.
