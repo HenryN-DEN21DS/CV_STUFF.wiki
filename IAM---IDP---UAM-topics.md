@@ -43,7 +43,8 @@ Het DSWOC ESRI GIS project in de cloud creerde de blauwdruk voor de IAM/IDP oplo
 Schets van de IAAS,PAAS, SAAS oplossing voor een ESRI GEO GIS PLatform in de Azure cloud. Azure Subscription en Azure Active Directory, Azure devops in de close samenwerking van ontwikkel het platform t/m CICD van Platform naar in gebruik name eind gebruikers (IAM, UAM, IDP in place Azure style)
 <BR><BR>
 ![2023_Azure_Tennant_GEOGIS_Sandbox](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/fa1ea0a8-9123-470b-adf7-a2871b8096e8)
-PAAS Perspectief met de funktioneel individuele componenten en onder controle van de AAD (links boven in virtueel netwerk)
+PAAS Perspectief met de funktioneel individuele componenten en onder controle van de AAD (VM met de 2 pyramides). ESRI GIS AAD VM/config was
+specifiek alleen voor het gebruik van de gedefineerde ESRI-GIS workstation/Server Infra gemaakt (ook IAM Pilot, splendid isolated).
 <BR><BR>
 <b>* Parallel track DSWO op Private Cloud Oracle PCA m.b.v. Kubernetes clusters. </b> 
 <BR><BR>
