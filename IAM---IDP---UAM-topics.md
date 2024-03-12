@@ -12,7 +12,7 @@ Escalatie traject Authorisatie van Robot Accounts in het domestic domain (ING re
 
 2017 - 2023 Lowell (Essen Duitsland).
 
-DWH en andere Oracle Database uitgerust met VPD access (Role based Access, Row level Acces, Column Lovel Access, realtime redacting (datamasking, pseudomonisering, anonymisering). 
+DWH en andere Oracle Database uitgerust met VPD access (Role based Access, Row level Acces, Column Lovel Access, realtime redacting (datamasking, pseudomonisering, anonymisering). AD management en debugging. LDAP configuraties Apps <-> database.
 
 <b> IID/IAM/IDP solutions in the field </b>
 <BR><BR>
