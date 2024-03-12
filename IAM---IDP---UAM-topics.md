@@ -42,6 +42,8 @@ PAAS Perspectief met de funktioneel individuele componenten en onder controle va
 <b>* Parallel track DSWO op Private Cloud Oracle PCA m.b.v. Kubernetes clusters. </b> 
 <BR><BR>
 ![DSWO Kubernetes platform](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/5a7f1e8a-c919-45d9-a323-651ded0cea28)
+Schets van DSWO (data Science Werkomgeving) op een kubernetes platform ingericht o.b.v. funktionele scheiding DS core, tooling, beheer. 
+O.b.v. De identificatie van de user en purpose definitie wordt een dedicated Docker image gespawned.
 
 <b> UWV 2023 - 2024 Data Solution Architect (Datafabriek). </b>
 <BR><BR>
