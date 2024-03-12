@@ -14,7 +14,7 @@ Security Audit (CAS) evidence delivery. Beheer UAM/IAM van de BI applicatiesyste
 Escalatie traject Authorisatie van Robot Accounts in het domestic domain (ING regels DNB).
 Data/informatie "in transit" altijd encrypted zowel SFTP als Data verkeer over TCP/IP. Encrypted connections, TLS 
 
-****2017 - 2023 Lowell (Essen Duitsland) (vanaf de 2020 "private cloud Vodaphone Frankfurt). ****
+**2017 - 2023 Lowell (Essen Duitsland) (vanaf de 2020 "private cloud Vodaphone Frankfurt). **
 (Project "Palmira one Bi") 
 
 Lowell DACH DWH en andere Oracle Databases uitgerust met VPD config/access (Role based Access, Row level Acces, Column Lovel Access, realtime redacting (datamasking, pseudomonisering, anonymisering). AD management en debugging. LDAP configuraties Apps <-> database.
@@ -27,6 +27,7 @@ Dictu 2021 - 2023 Data Solution Architect (Dictu Data Services).
 * Schets NCG DWH in de Azure cloud. IAM/IDP Access via subscription and identity discovery, authorisation using AAD B2B features. Purpose made Data delivery via MFT/SFTP Services obsolete and make it possible for subscription holders to see and analyse the data you normally get delivered. 
 (June-Aug 2022)
 <BR><BR>
+Datafabriek UWV - Data Solution Architect.
 <BR><BR>
 ![2023_IIQ_IAM_IDP_Solution](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/d6e6eb5e-b5a4-4830-950c-5e6017bed93a)
 * Schets Usage of Kerberos, AID en IIQ to create an start for a enterprise solution. Problem governmental planning Kerberos will be deployed at the beginning of 2026. (OCt-Dec 2023)
