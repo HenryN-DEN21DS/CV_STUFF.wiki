@@ -10,10 +10,10 @@ Welcome to the wiki CV_STUFF in the cloud !
 Teasers
 
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/304ec67e-ea43-44c4-9285-e34fbc38aeca)
-* Schets Feature driven Agile CDCI WOW (FDA_CDCI_WOW).
+* Schets Feature driven Agile CDCI WOW (FDA_CDCI_WOW) (Aug 2021 - FEb 2024).
 
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/1e18480f-82a3-4720-9c5f-932bd675bae3)
-* Schets Mastery on boardingsproces "Feature driven Agile CDCI WOW" (FDA_CDCI_WOW).
+* Schets Mastery on boardingsproces "Feature driven Agile CDCI WOW" (FDA_CDCI_WOW) (Jan - Mrt 2023)
 <BR><BR>
 <BR><BR>
 <b> IID/IAM/IDP solutions in the field </b>
