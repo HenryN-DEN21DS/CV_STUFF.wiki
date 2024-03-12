@@ -23,7 +23,8 @@ Mrt 2022 Cyberattack Russia, 3 maanden externen stil. Daarna compleet herbouw ou
 <BR><BR>
 
 ![ODI_FIAB_ROLLEN_SOLL IST](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/dd15b889-39bb-498d-8257-bde8a6128e44)
-**OFSAA ODI,ING Group; SOLL IST Matrix IAM privilegestoewijzing vertaling van group naar rol **
+<b> OFSAA ODI,ING Group; SOLL IST Matrix IAM privilegestoewijzing vertaling van group naar rol (metadata in de applicatie). Doel 
+beheer van IAM/IID en cdaas (continous delivery) via Avkesa </b>
 <BR><BR>
 <b>Dictu 2021 - 2023 Data Solution Architect (Dictu Data Services) </b>
 <BR><BR>
