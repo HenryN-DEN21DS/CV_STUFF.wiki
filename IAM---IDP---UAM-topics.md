@@ -1,5 +1,8 @@
 ING 2018 - 2020  Chapterlead
 
+<b> IID/IAM/IDP solutions in the field </b>
+<BR>
+
 ITRMP / IRAM2 dashboard. (SOLL /IST Matrix maintenance (funktie/ rollen / fine grain) (vast format voor CDAAS)
 2020 delegated Data Owner Tribe Achterstanden.
 
@@ -14,8 +17,6 @@ Escalatie traject Authorisatie van Robot Accounts in het domestic domain (ING re
 
 DWH en andere Oracle Database uitgerust met VPD access (Role based Access, Row level Acces, Column Lovel Access, realtime redacting (datamasking, pseudomonisering, anonymisering). AD management en debugging. LDAP configuraties Apps <-> database.
 
-<b> IID/IAM/IDP solutions in the field </b>
-<BR><BR>
 ![2022_NCG_B2B_Propasal](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/74c94c67-6c46-4062-b9fd-775e7f84244f)
 * Schets NCG DWH in de Azure cloud. IAM/IDP Access via subscription and identity discovery, authorisation using AAD B2B features. Purpose made Data delivery via MFT/SFTP Services obsolete and make it possible for subscription holders to see and analyse the data you normally get delivered. 
 (June-Aug 2022)
