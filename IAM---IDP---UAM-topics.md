@@ -14,8 +14,8 @@ Security Audit (CAS) evidence delivery. Beheer UAM/IAM van de BI applicatiesyste
 Escalatie traject Authorisatie van Robot Accounts in het domestic domain (ING regels DNB).
 Data/informatie "in transit" altijd encrypted zowel SFTP als Data verkeer over TCP/IP. Encrypted connections, TLS 
 
-**2017 - 2023 Lowell (Essen Duitsland) (vanaf de 2020 "private cloud Vodaphone Frankfurt). **
-**(Project "Palmira one Bi") **
+****2017 - 2023 Lowell (Essen Duitsland) (vanaf de 2020 "private cloud Vodaphone Frankfurt). ****
+(Project "Palmira one Bi") 
 
 Lowell DACH DWH en andere Oracle Databases uitgerust met VPD config/access (Role based Access, Row level Acces, Column Lovel Access, realtime redacting (datamasking, pseudomonisering, anonymisering). AD management en debugging. LDAP configuraties Apps <-> database.
 Datamarts direct Access Gemaskeerd, Via QLIK sense (QLIK sense User identiteit gekoppelde privileges bepalen mate van Datamasking.
