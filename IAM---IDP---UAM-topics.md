@@ -14,17 +14,17 @@ Security Audit (CAS) evidence delivery. Beheer UAM/IAM (Aveksa) van de BI applic
 Escalatie traject Authorisatie van Robot Accounts in het domestic domain (ING regels DNB).
 Data/informatie "in transit" altijd encrypted zowel SFTP als Data verkeer over TCP/IP. Encrypted connections, TLS 
 <BR><BR>
+
+![ODI_FIAB_ROLLEN_SOLL IST](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/dd15b889-39bb-498d-8257-bde8a6128e44)
+<b> OFSAA ODI,ING Group; SOLL IST Matrix IAM privilegestoewijzing vertaling van group naar rol (metadata in de applicatie). Doel 
+beheer van IAM/IID en cdaas (continous delivery) via Avkesa </b>
+<BR><BR>
 <b>Lowell 2017 - 2023 (Essen Duitsland) (vanaf de 2020 "private cloud Vodaphone Frankfurt).  </b>
 (Project "Palmira one Bi") DWH Solution Architect / later Oracle Solution Architect
 
 Lowell DACH DWH en andere Oracle Databases uitgerust met VPD config/access (Role based Access, Row level Acces, Column Lovel Access, realtime redacting (datamasking, pseudomonisering, anonymisering). AD management en debugging. LDAP configuraties Apps <-> database.
 Datamarts direct Access Gemaskeerd, Via QLIK sense (QLIK sense User identiteit gekoppelde privileges bepalen mate van Datamasking.
 Mrt 2022 Cyberattack Russia, 3 maanden externen stil. Daarna compleet herbouw oude systemen incl IAM en fortificaties.
-<BR><BR>
-
-![ODI_FIAB_ROLLEN_SOLL IST](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/dd15b889-39bb-498d-8257-bde8a6128e44)
-<b> OFSAA ODI,ING Group; SOLL IST Matrix IAM privilegestoewijzing vertaling van group naar rol (metadata in de applicatie). Doel 
-beheer van IAM/IID en cdaas (continous delivery) via Avkesa </b>
 <BR><BR>
 <b>Dictu 2021 - 2023 Data Solution Architect (Dictu Data Services) </b>
 <BR><BR>
