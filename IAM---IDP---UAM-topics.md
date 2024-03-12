@@ -39,7 +39,7 @@ Schets van de IAAS,PAAS, SAAS oplossing voor een ESRI GEO GIS PLatform in de Azu
 ![2023_Azure_Tennant_GEOGIS_Sandbox](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/fa1ea0a8-9123-470b-adf7-a2871b8096e8)
 PAAS Perspectief met de funktioneel individuele componenten en onder controle van de AAD (links boven in virtueel netwerk)
 <BR><BR>
-Parallel track DSWO op Private Cloud Oracle PCA m.b.v. Kubernetes clusters.
+<b>* Parallel track DSWO op Private Cloud Oracle PCA m.b.v. Kubernetes clusters. </b> 
 <BR><BR>
 ![DSWO Kubernetes platform](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/5a7f1e8a-c919-45d9-a323-651ded0cea28)
 
