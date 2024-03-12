@@ -34,7 +34,7 @@ Data Soluton Architect zowel in Project als later in de lijn.
 <BR><BR>
 ![UWV_DF_UAM](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/e8d7e331-1d10-4642-8620-a942c9f18f30)
 
-<BR>
+<BR><BR>
 ![2023_IIQ_IAM_IDP_Solution](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/d6e6eb5e-b5a4-4830-950c-5e6017bed93a)
 * Schets Usage of Kerberos, AID en IIQ to create an start for a enterprise solution. Problem governmental planning Kerberos will be deployed at the beginning of 2026. (OCt-Dec 2023)
 <BR><BR>
