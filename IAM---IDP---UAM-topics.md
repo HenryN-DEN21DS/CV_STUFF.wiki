@@ -14,7 +14,6 @@ Security Audit (CAS) evidence delivery. Beheer UAM/IAM (Aveksa) van de BI applic
 Escalatie traject Authorisatie van Robot Accounts in het domestic domain (ING regels DNB).
 Data/informatie "in transit" altijd encrypted zowel SFTP als Data verkeer over TCP/IP. Encrypted connections, TLS 
 <BR><BR>
-<BR><BR>
 <b>Lowell 2017 - 2023 (Essen Duitsland) (vanaf de 2020 "private cloud Vodaphone Frankfurt).  </b>
 (Project "Palmira one Bi") DWH Solution Architect / later Oracle Solution Architect
 
