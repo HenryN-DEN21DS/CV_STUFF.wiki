@@ -22,11 +22,11 @@ Datamarts direct Access Gemaskeerd, Via QLIK sense (QLIK sense User identiteit g
 Mrt 2022 Cyberattack Russia, 3 maanden externen stil. Daarna compleet herbouw oude systemen incl IAM en fortificaties.
 
 <b>Dictu 2021 - 2023 Data Solution Architect (Dictu Data Services) </b>
-
+<BR><BR>
 Gedurende mijn periode bij dictu heb ik 2 PSA's en 9 Agile Architectuur Produkten naar het architectuur loket en board gebracht. De on prem
 c.q. private cloud platforms werden met de IAM dictu building blocks uitgerust. 
 ![DICTU_IAM_IDP_Building blocks](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/bd3976c6-3fad-4140-948a-62cefd93b467)
-
+<BR><BR>
 
 ![2022_NCG_B2B_Propasal](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/74c94c67-6c46-4062-b9fd-775e7f84244f)
 * Schets NCG DWH in de Azure cloud. IAM/IDP Access via subscription and identity discovery, authorisation using AAD B2B features. Purpose made Data delivery via MFT/SFTP Services obsolete and make it possible for subscription holders to see and analyse the data you normally get delivered. 
