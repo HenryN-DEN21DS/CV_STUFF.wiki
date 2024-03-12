@@ -9,3 +9,7 @@ ITRMP / IRAM2 dashboard. (SOLL /IST Matrix maintenance (funktie/ rollen / fine g
 
 Security Audit (CAS) evidence delivery. Beheer UAM/IAM van de BI applicatiesystemen, Robotics. 
 Escalatie traject Authorisatie van Robot Accounts in het domestic domain (ING regels DNB).
+
+2017 - 2023 Lowell (Essen Duitsland).
+
+DWH en andere Oracle Database uitgerust met VPD access (Row based Acces, Column based Access, realtime redacting (datamasking, pseudomonisering, anonymisering). 
