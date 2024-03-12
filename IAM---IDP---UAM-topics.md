@@ -24,7 +24,7 @@ beheer van IAM/IID en cdaas (continous delivery) via Avkesa </b>
 
 Lowell DACH DWH en andere Oracle Databases uitgerust met VPD config/access (Role based Access, Row level Acces, Column Lovel Access, realtime redacting (datamasking, pseudomonisering, anonymisering). AD management en debugging. LDAP configuraties Apps <-> database.
 Datamarts direct Access Gemaskeerd, Via QLIK sense (QLIK sense User identiteit gekoppelde privileges bepalen mate van Datamasking.
-Mrt 2022 Cyberattack Russia, 3 maanden externen stil. Daarna compleet herbouw oude systemen incl IAM en fortificaties.
+Mrt 2022 Cyberattack Russia, 3 maanden werk van externen stilgelegd. Daarna compleet herbouw oude systemen incl IAM en fortificaties.
 <BR><BR>
 <b>Dictu 2021 - 2023 Data Solution Architect (Dictu Data Services) </b>
 <BR><BR>
