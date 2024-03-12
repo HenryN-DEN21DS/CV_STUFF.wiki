@@ -29,8 +29,8 @@ Dictu 2021 - 2023 Data Solution Architect (Dictu Data Services).
 <BR><BR>
 * UWV 2023 - 2024 Data Solution Architect (Datafabriek).
 <BR><BR>
-On boarding methodie; Privileges toewijzen voor User met een specifieke funktie in Agile team. Ontwikkelen Priveleges profiel
-Data Soluton Architect zowel in Project als later in de lijn.
+On boarding methodie; Privileges toewijzen voor User met een specifieke funktie in Agile team. Ontwikkelen Privileges profiel
+Data Soluton Architect zowel in Project als later in de lijn (sept - dev 2023).
 <BR><BR>
 ![UWV_DF_UAM](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/e8d7e331-1d10-4642-8620-a942c9f18f30)
 
