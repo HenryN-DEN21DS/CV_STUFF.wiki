@@ -23,5 +23,5 @@ Teasers
 <BR><BR>
 <BR><BR>
 ![2023_IIQ_IAM_IDP_Solution](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/d6e6eb5e-b5a4-4830-950c-5e6017bed93a)
-* Schets Usage of Kerberos, AID en IID to create an start for a enterprise solution. Problem governmental planning Kerberos will be deployed at the beginning of 2026. 
+* Schets Usage of Kerberos, AID en IIQ to create an start for a enterprise solution. Problem governmental planning Kerberos will be deployed at the beginning of 2026. 
 <BR><BR>
