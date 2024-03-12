@@ -1,7 +1,7 @@
 <b> IID/IAM/IDP solutions in the field </b>
 <BR>
 
-ING 2018 - 2020  Chapterlead
+**ING 2018 - 2020  Chapterlead**
 
 ITRMP / IRAM2 dashboard. (SOLL /IST Matrix maintenance (funktie/ rollen / fine grain) (vast format voor CDAAS)
 2020 delegated Data Owner Tribe Achterstanden.
@@ -12,10 +12,14 @@ ITRMP / IRAM2 dashboard. (SOLL /IST Matrix maintenance (funktie/ rollen / fine g
 
 Security Audit (CAS) evidence delivery. Beheer UAM/IAM van de BI applicatiesystemen, Robotics. 
 Escalatie traject Authorisatie van Robot Accounts in het domestic domain (ING regels DNB).
+Data/informatie "in transit" altijd encrypted zowel SFTP als Data verkeer over TCP/IP. Encrypted connections, TLS 
 
-2017 - 2023 Lowell (Essen Duitsland).
+**2017 - 2023 Lowell (Essen Duitsland) (vanaf de 2020 "private cloud Vodaphone Frankfurt). **
+**(Project "Palmira one Bi") **
 
-DWH en andere Oracle Database uitgerust met VPD access (Role based Access, Row level Acces, Column Lovel Access, realtime redacting (datamasking, pseudomonisering, anonymisering). AD management en debugging. LDAP configuraties Apps <-> database.
+Lowell DACH DWH en andere Oracle Databases uitgerust met VPD config/access (Role based Access, Row level Acces, Column Lovel Access, realtime redacting (datamasking, pseudomonisering, anonymisering). AD management en debugging. LDAP configuraties Apps <-> database.
+Datamarts direct Access Gemaskeerd, Via QLIK sense (QLIK sense User identiteit gekoppelde privileges bepalen mate van Datamasking.
+Mrt 2022 Cyberattack Russia, 3 maanden externen stil. Daarna compleet herbouw oude systemen incl IAM en fortificaties.
 
 Dictu 2021 - 2023 Data Solution Architect (Dictu Data Services).
 
