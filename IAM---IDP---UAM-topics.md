@@ -33,8 +33,11 @@ c.q. private cloud platforms werden met de IAM dictu building blocks uitgerust.
 <BR><BR>
 Het DSWOC ESRI GIS project in de cloud creerde de blauwdruk voor de IAM/IDP oplossing voor de Azure Dictu Tennant.
 ![2023_Azure_Tennant_GEOGIS](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/06bb464d-4fbd-4533-bbd4-9802381dae10)
+
+Schets van de IAAS,PAAS, SAAS oplossing voor een ESRI GEO GIS PLatform in de Azure cloud. Azure Subscription en Azure Active Directory, Azure devops in de close samenwerking van ontwikkel het platform t/m CICD van Platform naar in gebruik name eind gebruikers (IAM, UAM, IDP in place Azure style)
 <BR><BR>
 ![2023_Azure_Tennant_GEOGIS_Sandbox](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/fa1ea0a8-9123-470b-adf7-a2871b8096e8)
+PAAS Perspectief met de funktioneel individuele componenten en onder controle van de AAD (links boven in virtueel netwerk)
 <BR><BR>
 <b> UWV 2023 - 2024 Data Solution Architect (Datafabriek). </b>
 <BR><BR>
