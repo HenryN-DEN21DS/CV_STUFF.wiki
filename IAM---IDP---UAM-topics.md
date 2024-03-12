@@ -46,6 +46,7 @@ Schets van DSWO (data Science Werkomgeving) op een kubernetes platform ingericht
 O.b.v. De identificatie van de user en purpose definitie wordt een dedicated Docker image gespawned.
 <BR><BR>
 ![DSWO_Attribute driven _UAM](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/ec508176-6767-43a7-b0d7-d0ff93ac4cbc)
+Schets 2e trap identiteit/purpose driven configuratie van de datavirtualisatie (data provisoning laag) voor de analyse op de databronnen. 
 <BR><BR>
 <b> UWV 2023 - 2024 Data Solution Architect (Datafabriek). </b>
 <BR><BR>
