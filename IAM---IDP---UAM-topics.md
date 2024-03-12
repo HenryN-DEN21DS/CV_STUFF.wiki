@@ -27,7 +27,7 @@ Mrt 2022 Cyberattack Russia, 3 maanden externen stil. Daarna compleet herbouw ou
 * Schets NCG DWH in de Azure cloud. IAM/IDP Access via subscription and identity discovery, authorisation using AAD B2B features. Purpose made Data delivery via MFT/SFTP Services obsolete and make it possible for subscription holders to see and analyse the data you normally get delivered. 
 (June-Aug 2022)
 <BR><BR>
-* UWV 2023 - 2024 Data Solution Architect (Datafabriek).
+<b> UWV 2023 - 2024 Data Solution Architect (Datafabriek). </b>
 <BR><BR>
 On boarding methodiek; Privileges toewijzen voor User met een specifieke funktie in Agile team. Ontwikkelen Privileges profiel
 Data Soluton Architect zowel in Project als later in de lijn (sept - dev 2023).
