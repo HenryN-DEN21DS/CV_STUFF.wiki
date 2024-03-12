@@ -32,6 +32,7 @@ c.q. private cloud platforms werden met de IAM dictu building blocks uitgerust.
 (June-Aug 2022). Door uitloop van de subscription migratie door de privileges objecten delay in de Dictu Tennant is de realisatiepas in mei 2023 uitgevoerd. 
 <BR><BR>
 Het DSWOC ESRI GIS project in de cloud creerde de blauwdruk voor de IAM/IDP oplossing voor de Azure Dictu Tennant.
+![2023_Azure_Tennant_GEOGIS](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/06bb464d-4fbd-4533-bbd4-9802381dae10)
 <BR><BR>
 ![2023_Azure_Tennant_GEOGIS_Sandbox](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/fa1ea0a8-9123-470b-adf7-a2871b8096e8)
 <BR><BR>
