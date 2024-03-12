@@ -38,6 +38,10 @@ On boarding methodiek; Privileges toewijzen voor User met een specifieke funktie
 Data Soluton Architect zowel in Project als later in de lijn (sept - dev 2023).
 <BR><BR>
 ![UWV_DF_UAM](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/e8d7e331-1d10-4642-8620-a942c9f18f30)
+<BR><BR>
+Het DSWOC ESRI GIS project in de cloud creerde de blauwdruk voor de IAM/IDP oplossing voor de Azure Dictu Tennant.
+
+![2023_Azure_Tennant_GEOGIS_Sandbox](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/fa1ea0a8-9123-470b-adf7-a2871b8096e8)
 
 <BR><BR>
 ![2023_IIQ_IAM_IDP_Solution](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/d6e6eb5e-b5a4-4830-950c-5e6017bed93a)
