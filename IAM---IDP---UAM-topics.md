@@ -27,10 +27,13 @@ Gedurende mijn periode bij dictu heb ik 2 PSA's en 9 Agile Architectuur Produkte
 c.q. private cloud platforms werden met de IAM dictu building blocks uitgerust. 
 ![DICTU_IAM_IDP_Building blocks](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/bd3976c6-3fad-4140-948a-62cefd93b467)
 <BR><BR>
-
 ![2022_NCG_B2B_Propasal](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/74c94c67-6c46-4062-b9fd-775e7f84244f)
 * Schets NCG DWH in de Azure cloud. IAM/IDP Access via subscription and identity discovery, authorisation using AAD B2B features. Purpose made Data delivery via MFT/SFTP Services obsolete and make it possible for subscription holders to see and analyse the data you normally get delivered. 
 (June-Aug 2022)
+<BR><BR>
+Het DSWOC ESRI GIS project in de cloud creerde de blauwdruk voor de IAM/IDP oplossing voor de Azure Dictu Tennant.
+<BR><BR>
+![2023_Azure_Tennant_GEOGIS_Sandbox](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/fa1ea0a8-9123-470b-adf7-a2871b8096e8)
 <BR><BR>
 <b> UWV 2023 - 2024 Data Solution Architect (Datafabriek). </b>
 <BR><BR>
@@ -38,11 +41,6 @@ On boarding methodiek; Privileges toewijzen voor User met een specifieke funktie
 Data Soluton Architect zowel in Project als later in de lijn (sept - dev 2023).
 <BR><BR>
 ![UWV_DF_UAM](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/e8d7e331-1d10-4642-8620-a942c9f18f30)
-<BR><BR>
-Het DSWOC ESRI GIS project in de cloud creerde de blauwdruk voor de IAM/IDP oplossing voor de Azure Dictu Tennant.
-
-![2023_Azure_Tennant_GEOGIS_Sandbox](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/fa1ea0a8-9123-470b-adf7-a2871b8096e8)
-
 <BR><BR>
 ![2023_IIQ_IAM_IDP_Solution](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/d6e6eb5e-b5a4-4830-950c-5e6017bed93a)
 * Schets Usage of Kerberos, AID en IIQ to create an start for a enterprise solution. Problem governmental planning Kerberos will be deployed at the beginning of 2026. (OCt-Dec 2023)
