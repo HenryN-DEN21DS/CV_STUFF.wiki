@@ -20,8 +20,9 @@ Teasers
 <BR><BR>
 ![2022_NCG_B2B_Propasal](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/74c94c67-6c46-4062-b9fd-775e7f84244f)
 * Schets NCG DWH in de Azure cloud. IAM/IDP Access via subscription and identity discovery, authorisation using AAD B2B features. Purpose made Data delivery via MFT/SFTP Services obsolete and make it possible for subscription holders to see and analyse the data you normally get delivered. 
+(June-Aug 2022)
 <BR><BR>
 <BR><BR>
 ![2023_IIQ_IAM_IDP_Solution](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/d6e6eb5e-b5a4-4830-950c-5e6017bed93a)
-* Schets Usage of Kerberos, AID en IIQ to create an start for a enterprise solution. Problem governmental planning Kerberos will be deployed at the beginning of 2026. 
+* Schets Usage of Kerberos, AID en IIQ to create an start for a enterprise solution. Problem governmental planning Kerberos will be deployed at the beginning of 2026. (OCt-Dec 2023)
 <BR><BR>
