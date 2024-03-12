@@ -10,7 +10,7 @@ ITRMP / IRAM2 dashboard. (SOLL /IST Matrix maintenance (funktie/ rollen / fine g
 ![IAM_ING_2019_Definities](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/4a662d62-5ec4-4e76-8e66-ec5eff0d7fb0)
 ![IAM_ING_2019_Accounts](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/21b9b2e7-56e2-427c-9972-9ca1c2d935b5)
 
-Security Audit (CAS) evidence delivery. Beheer UAM/IAM van de BI applicatiesystemen, Robotics. 
+Security Audit (CAS) evidence delivery. Beheer UAM/IAM (Aveksa) van de BI applicatiesystemen, Robotics, mensen 
 Escalatie traject Authorisatie van Robot Accounts in het domestic domain (ING regels DNB).
 Data/informatie "in transit" altijd encrypted zowel SFTP als Data verkeer over TCP/IP. Encrypted connections, TLS 
 
@@ -27,7 +27,8 @@ Dictu 2021 - 2023 Data Solution Architect (Dictu Data Services).
 * Schets NCG DWH in de Azure cloud. IAM/IDP Access via subscription and identity discovery, authorisation using AAD B2B features. Purpose made Data delivery via MFT/SFTP Services obsolete and make it possible for subscription holders to see and analyse the data you normally get delivered. 
 (June-Aug 2022)
 <BR><BR>
-Datafabriek UWV - Data Solution Architect.
+UWV 2023 - 2024 Data Solution Architect (Datafabriek).
+
 <BR><BR>
 ![2023_IIQ_IAM_IDP_Solution](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/d6e6eb5e-b5a4-4830-950c-5e6017bed93a)
 * Schets Usage of Kerberos, AID en IIQ to create an start for a enterprise solution. Problem governmental planning Kerberos will be deployed at the beginning of 2026. (OCt-Dec 2023)
