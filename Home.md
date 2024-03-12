@@ -15,6 +15,7 @@ Teasers
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/1e18480f-82a3-4720-9c5f-932bd675bae3)
 * Schets Mastery on boardingsproces "Feature driven Agile CDCI WOW" (FDA_CDCI_WOW).
 
+
 IID/IAM/IDP solutions in the field
 
 ![2022_NCG_B2B_Propasal](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/74c94c67-6c46-4062-b9fd-775e7f84244f)
