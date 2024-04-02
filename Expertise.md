@@ -812,7 +812,7 @@ Databases | Oracle   Warehouse Builder, Oracle Data Integrator (ODI) 10, 11, 12c
 Solutions | SAP/SAPBW,   Oracle e-Business Suite, Exact (op Oracle, sqlserver), JDE, Oracle Health   Care Apps. OFSAA Siebel, Clear, SNON, Oracle HFM/EPM
 Methoden | CDM, Oracle   Warehouse Method, ITIL, PRINCE2, DSDM, Ciber Project Framework, TMAP, TOGAF , Nora, Archimate, RUP, Agile, Scrum, Spotify, Safe
 Tools en applicaties | Oracle   Enterprise Manager, TOAD for Oracle, Oracle SQL Developer, SQL    Navigator   (Quest), Tuning tools, JCS Scheduling, Embarcadero Change Manager, MS Visual   Studio, Microsoft Orchestrator (SystemCenter), AA 10-11, Designer 2000,   Forms, Microsoft Visio, spotfire, Jdeveloper, DevOps Azure, Jython, Python (2,3), IBM Infosphere Suite 10/11
-OLAP | Cognos   Powerplay, Cognos 8 Analyses, Oracle OLAP Services, Oracle Express, ROLAP,   Business Ojects, Crystal Reports (SAP), OBIEE, OVD, Qlik Sense
+OLAP | Cognos   Powerplay, Cognos 8 Analyses, Oracle OLAP Services, Oracle Express, ROLAP,   Business Ojects, Crystal Reports (SAP), OBIEE, OVD, Qlik Sense, SAS 9 (DI< studio, EPG), SAS Viya 3.5/4
 Programmeertalen | SQL, T-SQL, PL/SQL, VBA, JavaScript,   C/C++, TCL/OMB+, Cobol, ASP/JSP, Groovy, Yaml, HTML, Java, PHP, XML, OS Shell   Scripting
 Focus | Data   Warehousing/ETL, Business Intelligence, BSC/BPM/Business processen, ERPs,  Source Apps in General, Data Science, AI/ML, CI/CD
 Functies | Solution Architect, Architect,   Chapter Lead, Projectmanagement, Auditing, Change Management, Business   Consultancy, Informatieanalyse & Ontwerp, DWH/ETL Ontwikkeling, BI   Ontwikkeling, Tuning & Optimalisatie, Beheer
