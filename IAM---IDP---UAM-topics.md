@@ -73,6 +73,7 @@ Data Soluton Architect zowel in Project als later in de lijn (sept - dev 2023).
 <BR><BR>
 Valideren en aanpassen HLD, Chasen m.b.t Pilot akties, feasibility studie en validatie van eerder werk Lead Solution Architect, oplossingen voor knelpunten (m.n. de fine grain privileges ordening, toewijzinng naar rol en promotie naar domain level) bleken problematisch. Proces priv naar technische invulling bleek heel moeizame vorderingen te maken). Ticket Concept en delen van duties tussen sailpoint en AD lastig. Zowel voor de gebruikers, beheerders als de applicatiesystemen.  
 <BR><BR>
+## Lowell 2024, na opheffing externe (stop 1-1-2023 - 1-1-2024)
 Zerotrust in een notedop.
 <BR><BR>
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/82f994f8-3b81-4078-816c-242aedd872ee)
