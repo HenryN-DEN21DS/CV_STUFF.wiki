@@ -1,5 +1,7 @@
 # Publikaties en presentaties voor een groter publiek (zowel digitaal als fysiek).
 
+* 2024  Significantly improves data integration and management and handles data quality and consistency efficiently . . . ODI
+        https://www.peerspot.com/products/oracle-data-integrator-odi-reviews?review_id=6226525
 * 2023  Azure Dataplatform Masteryplan Isatis Data Solutions Unit (MUD, Coorperate Tennant, Creeren van Business Value)
 * 2023  Onboarding concept Feature driven Agile CDCI (Cloud) WOW (presenaties, NVWA (BIEG, DKVI, MCS), DRO, RDI, RVO.
 * 2023  Zoektocht naar de Data-Owner (presentatie OCI cloud solution Enterprise BI, NVWA BIEG).
