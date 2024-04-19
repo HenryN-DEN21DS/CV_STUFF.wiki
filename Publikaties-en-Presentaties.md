@@ -3,6 +3,8 @@
 * 2023  Azure Dataplatform Masteryplan Isatis Data Solutions Unit (MUD, Coorperate Tennant, Creeren van Business Value)
 * 2023  Onboarding concept Feature driven Agile CDCI (Cloud) WOW (presenaties, NVWA (BIEG, DKVI, MCS), DRO, RDI, RVO.
 * 2023  Zoektocht naar de Data-Owner (presentatie OCI cloud solution Enterprise BI, NVWA BIEG).
+* 2023  Modular, good for ETL workflows, and offers good metadata . . . . . . Informatie Powercenter
+        https://www.peerspot.com/products/informatica-powercenter-reviews?review_id=2997957
 * 2022  Ghostwriter: Diverse presentaties van Dictu datadiensten (Datahub, DSWO en CDCI) tijdens de innovatiemiddagen. 
 * 2021  Leerlijn Data Solution Specialist in KWIV (Dictu Leren & Ontwikkelen)(openstelling in leerportal) (https://www.rijksorganisatieodi.nl/kwiv) 
 * 2016  Oracle Exadata as OFSAA technology platform. (IT Central Station).
