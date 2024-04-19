@@ -815,7 +815,7 @@ Tools en applicaties | Oracle   Enterprise Manager, TOAD for Oracle, Oracle SQL 
 OLAP | Cognos   Powerplay, Cognos 8 Analyses, Oracle OLAP Services, Oracle Express, ROLAP,   Business Ojects, Crystal Reports (SAP), OBIEE, OVD, Qlik Sense, SAS 9 (DI< studio, EPG), SAS Viya 3.5/4
 Programmeertalen | SQL, T-SQL, PL/SQL, VBA, JavaScript,   C/C++, TCL/OMB+, Cobol, ASP/JSP, Groovy, Yaml, HTML, Java, PHP, XML, OS Shell   Scripting
 Focus | Data   Warehousing/ETL, Business Intelligence, BSC/BPM/Business processen, ERPs,  Source Apps in General, Data Science, AI/ML, CI/CD
-Functies | Solution Architect, Architect,   Chapter Lead, Projectmanagement, Auditing, Change Management, Business   Consultancy, Informatieanalyse & Ontwerp, DWH/ETL Ontwikkeling, BI   Ontwikkeling, Tuning & Optimalisatie, Beheer
+Functies | Data Solution Architect, Data Architect, Chapter Lead Data Engineering, Projectmanagement, Auditing, Change Management, Business   Consultancy, Informatieanalyse & Ontwerp, DWH/ETL Ontwikkeling, BI   Ontwikkeling, Tuning & Optimalisatie, Beheer
 Domeinkennis | Overheid, medisch – maatschappelijke   zorg, Onderwijs, Banking (domestic, core, collections), Financiele   dienstverlening, Logistiek/handel/industrie, Detailhandel, Milieu
 
 
