@@ -12,6 +12,9 @@ Diverse pagina's gerefereerd in CV ! .
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/TOI's-Deliveries-vanuit-de-Funktie-bij-IBS 
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Digitale-boekenclub-%E2%80%90-ekindle-%E2%80%90* * 
 
+Cybersecurity threads opgelost.
+* https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Aktuele-cybersecurtiy-threats
+
 Teasers
 
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/304ec67e-ea43-44c4-9285-e34fbc38aeca)
