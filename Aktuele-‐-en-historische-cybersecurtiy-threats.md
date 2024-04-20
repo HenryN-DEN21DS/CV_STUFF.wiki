@@ -4,7 +4,7 @@ https://github.com/NCSC-NL
 ## Log4J vulnerabilities
 
 _### Log4j vulnerabilities opgelost voor:_
-1. Platforms van Lowell (8 ODI workstation VM en 4 Odi Servers), Private CLoud Vodaphone Frankfurt.
+1. Platforms van Lowell (8 ODI workstation VM en 4 Odi Servers), Private Cloud Vodaphone Frankfurt.
 2. Platforms onder beheerd Dictu Data diensten
 
 Log4J tijdlijn:
