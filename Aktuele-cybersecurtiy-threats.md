@@ -2,9 +2,9 @@ https://github.com/NCSC-NL
 
 ## Log4shell vulnerabilities
 
-_### Log4j vulnerabilities opgelost voor _
-1. Platforms van Lowell (8 ODI workstation VM en 4 Odi Servers)_
-2. Platforms onder beheerd Dictu Data diensten_
+_### Log4j vulnerabilities opgelost voor:_
+1. Platforms van Lowell (8 ODI workstation VM en 4 Odi Servers)
+2. Platforms onder beheerd Dictu Data diensten
 
 <html>
 <body>
