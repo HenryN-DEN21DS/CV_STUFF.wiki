@@ -1,6 +1,7 @@
-### Architectuur 
+## ### Architectuur 
 https://chatgpt.com/c/33f4b808-2c3c-4062-87e0-18543b8cfe53
-Overzicht Architectuur Concepten
+
+### Overzicht Architectuur Concepten
 https://chatgpt.com/c/c12e4080-8671-4949-9069-3a900cfa231a
 
 ### Spark, Apache Airflow, Scala
