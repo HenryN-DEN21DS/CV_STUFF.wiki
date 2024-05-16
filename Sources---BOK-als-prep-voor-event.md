@@ -9,7 +9,7 @@ https://chatgpt.com/c/8407be04-5105-4896-840a-1ed6c1d2d807
 
 ### Spark, Apache Airflow, Scala
 https://chatgpt.com/c/4f184b02-7ce5-4843-b066-5cc5aa10ddd9
-### Github van Apache Airflow
+* ### Github van Apache Airflow
 https://github.com/apache/airflow?tab=readme-ov-file#support-for-python-and-kubernetes-versions
 * Scala 
 https://chatgpt.com/c/0f92be4c-ef4b-4119-b2eb-ed9d78970e9c
