@@ -6,7 +6,8 @@ Welcome to the wiki CV_STUFF in the cloud !
 
 *** Prep pagina m.b.t. BOK.
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Sources---BOK-als-prep-voor-event
-Diverse pagina's gerefereerd in CV ! .
+
+*** Diverse pagina's gerefereerd in CV ! .
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Verwijzigingen-Trainingen--vanuit-CV-tabel
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Verwijzigingen-Zelfstudie-vanuit-CV-tabel
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Publikaties-en-Presentaties
