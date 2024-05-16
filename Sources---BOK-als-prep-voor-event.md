@@ -10,6 +10,8 @@ https://chatgpt.com/c/c12e4080-8671-4949-9069-3a900cfa231a
 
 ### Datamodellerings overzicht
 https://chatgpt.com/c/8407be04-5105-4896-840a-1ed6c1d2d807
+Beduidend uitgebreider
+https://chatgpt.com/c/53b22a89-6973-40b8-b0d4-92870dbb1eab
 
 ### Spark, Apache Airflow, Scala
 https://chatgpt.com/c/4f184b02-7ce5-4843-b066-5cc5aa10ddd9
