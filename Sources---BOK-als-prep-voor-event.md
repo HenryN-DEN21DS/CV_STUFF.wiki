@@ -1,6 +1,8 @@
 ## Architectuur 
 https://chatgpt.com/c/33f4b808-2c3c-4062-87e0-18543b8cfe53
 
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/f84a8a49-847a-491a-baf9-e045e61af966)
+
 ### Overzicht Architectuur Concepten
 https://chatgpt.com/c/c12e4080-8671-4949-9069-3a900cfa231a
 
