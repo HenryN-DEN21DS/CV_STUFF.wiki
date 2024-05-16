@@ -15,6 +15,8 @@ https://chatgpt.com/c/8407be04-5105-4896-840a-1ed6c1d2d807
  
 * https://chatgpt.com/c/53b22a89-6973-40b8-b0d4-92870dbb1eab
 
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/65f82101-d6bc-4ed7-becc-415263a37622)
+
 ### Spark, Apache Airflow, Scala
 https://chatgpt.com/c/4f184b02-7ce5-4843-b066-5cc5aa10ddd9
 * ### Github van Apache Airflow
