@@ -2,7 +2,7 @@
 https://chatgpt.com/c/33f4b808-2c3c-4062-87e0-18543b8cfe53
 
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/f84a8a49-847a-491a-baf9-e045e61af966)
-![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/fd3367ee-da7f-4dbd-a22a-0d4f0eef7d52)
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/676b9788-67d9-41dc-8552-000d776f8849)
 
 
 ### Overzicht Architectuur Concepten
