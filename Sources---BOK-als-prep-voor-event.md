@@ -1,3 +1,5 @@
+### Architectuur 
+https://chatgpt.com/c/33f4b808-2c3c-4062-87e0-18543b8cfe53
 
 ### Spark, Apache Airflow, Scala
 https://chatgpt.com/c/4f184b02-7ce5-4843-b066-5cc5aa10ddd9
