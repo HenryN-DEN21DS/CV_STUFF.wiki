@@ -7,6 +7,7 @@ Welcome to the wiki CV_STUFF in the cloud !
 *** Prep pagina m.b.t. BOK.
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Sources---BOK-als-prep-voor-event
 Hiervoor wordt het Bokken gedaan.
+<br>
 https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Data-Architect-(VNR%E2%80%9063247)
 
 *** Diverse pagina's gerefereerd in CV ! .
