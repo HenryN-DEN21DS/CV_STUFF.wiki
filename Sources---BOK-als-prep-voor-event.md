@@ -34,5 +34,8 @@ https://chatgpt.com/c/fca43306-3670-4a20-a8c2-c942ba467e61
 
 https://chatgpt.com/c/bb84d440-5cdb-4478-a3d4-c5d1be3d1a06
 
+Pyramide van Aitken.
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/abe1f500-037e-47f2-b4e3-eec707bf17f0)
+
 ### Belastingdienst queries in het duits to obtain information
 https://chatgpt.com/c/665cc367-9241-4dda-a159-194241ce9a36
