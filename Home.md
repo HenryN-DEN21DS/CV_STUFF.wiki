@@ -4,11 +4,10 @@ Welcome to the wiki CV_STUFF in the cloud !
 
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/IAM---IDP---UAM-topics
 
-*** Prep pagina m.b.t. BOK.
+*** Prep pagina's m.b.t. BOK en doel
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Sources---BOK-als-prep-voor-event
-Hiervoor wordt het Bokken gedaan.
-<br>
-https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Data-Architect-(VNR%E2%80%9063247)
+
+* https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Data-Architect-(VNR%E2%80%9063247)
 
 *** Diverse pagina's gerefereerd in CV ! .
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Verwijzigingen-Trainingen--vanuit-CV-tabel
