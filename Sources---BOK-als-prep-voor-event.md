@@ -1,3 +1,7 @@
+BOK wordt nu ook een populair acronym. Staat natuurlijk voor BOK.
+
+Hier nu mijn Bokje m.b.t. Topic . . . . .
+
 ## Architectuur 
 https://chatgpt.com/c/33f4b808-2c3c-4062-87e0-18543b8cfe53
 
