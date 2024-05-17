@@ -37,5 +37,33 @@ https://chatgpt.com/c/bb84d440-5cdb-4478-a3d4-c5d1be3d1a06
 Pyramide van Aitken.
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/abe1f500-037e-47f2-b4e3-eec707bf17f0)
 
+De Data Management Body of Knowledge (DAMA DMBOK) beschrijft _**de essentie van Data Architecture**_ als volgt:
+
+_**Definitie van Data Architecture:**_ Data Architecture beschrijft de structuur van een organisatie’s logische en fysieke data assets en data management resources. Dit omvat de principes, standaarden, modellen en implementatie van data en de onderliggende technologieën.
+
+Belang van Data Architecture:
+
+Integratie: Data Architecture zorgt voor de integratie van gegevens uit verschillende bronnen, waardoor een samenhangend overzicht van de data van de organisatie mogelijk wordt.
+Beheer: Het faciliteert effectief databeheer door standaarden en richtlijnen te bieden voor het ontwerpen, onderhouden en implementeren van data-oplossingen.
+Kwaliteit: Het helpt bij het waarborgen van de kwaliteit van data door duidelijke richtlijnen te bieden voor datamodellering, metadata management, en datastandaarden.
+Componenten van Data Architecture:
+
+Data Models: Beschrijvingen van de structuur, relaties, en beperkingen van data. Dit omvat conceptuele, logische en fysieke datamodellen.
+Data Standards: Specificaties en richtlijnen voor de organisatie, integriteit en beheer van data. Dit omvat naming conventions, data types, en data formats.
+Metadata: Data over data, die context en betekenis biedt, zoals datadefinities, dataprovenance, en data lineage.
+Data Storage and Retrieval: Mechanismen en technologieën voor het opslaan en ophalen van data, inclusief databases, data warehouses, en data lakes.
+Data Integration: Processen en technologieën voor het combineren van data uit verschillende bronnen, zoals ETL (Extract, Transform, Load) processen, data virtualisatie, en data federation.
+Rollen en Verantwoordelijkheden:
+
+Data Architect: Een professional die verantwoordelijk is voor het ontwerpen en onderhouden van de data architecture. De Data Architect werkt samen met andere IT- en business stakeholders om ervoor te zorgen dat de data architecture voldoet aan de zakelijke behoeften en technische eisen.
+Data Modeler: Een specialist die verantwoordelijk is voor het creëren en beheren van datamodellen die de data structuur en relaties binnen een organisatie definiëren.
+Principes van Data Architecture:
+
+Alignment with Business Goals: De data architecture moet afgestemd zijn op de strategische doelen en behoeften van de organisatie.
+Scalability and Flexibility: De architectuur moet schaalbaar en flexibel zijn om te kunnen omgaan met veranderende zakelijke eisen en technologieën.
+Standardization: Het gebruik van standaarden voor data definities, data modellen en dataprocessen om consistentie en interoperabiliteit te waarborgen.
+Data Governance: Het integreren van data governance praktijken om de kwaliteit, integriteit, en beveiliging van data te waarborgen.
+In de DAMA DMBOK wordt benadrukt dat een goed ontworpen Data Architecture essentieel is voor het effectief beheren van data en het ondersteunen van informatiemanagementprocessen binnen een organisatie. Het vormt de basis voor het implementeren van data management praktijken en het realiseren van bedrijfsdoelstellingen door middel van data-inzichten en analytics.
+
 ### Belastingdienst queries in het duits to obtain information
 https://chatgpt.com/c/665cc367-9241-4dda-a159-194241ce9a36
