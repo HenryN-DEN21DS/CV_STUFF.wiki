@@ -30,6 +30,8 @@ https://chatgpt.com/c/0f92be4c-ef4b-4119-b2eb-ed9d78970e9c
 https://chatgpt.com/c/fca43306-3670-4a20-a8c2-c942ba467e61
 
 ### DAMA DMBok
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/6998c4de-98f4-48a1-8fb0-d948e6f3af9f)
+
 https://chatgpt.com/c/bb84d440-5cdb-4478-a3d4-c5d1be3d1a06
 
 ### Belastingdienst queries in het duits to obtain information
