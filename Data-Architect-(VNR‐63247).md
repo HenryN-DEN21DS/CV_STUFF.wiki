@@ -13,3 +13,16 @@ Vanuit het jaarplan keten gegevens en de kaders en richtlijnen van h_**et CDO of
 _**Dit betekent concreet van binnenkomst of creatie tot waar het de organisatie verlaat of vernietigd wordt. Om dit te bewerkstelligen is er de behoefte ontstaan tot een Informatie/Data Architect te werven die ook kennis heeft van modelleren.**_
 
 
+***
+
+* Kennis of ervaring met opsporingsprocessen wordt zeer op prijs gesteld
+* Ervaring met Agile/Scrum werken is een pré
+* Kennis en ervaring DAMA/DMBOK is een pré
+* Brede IT kennis op basis van ruime ervaring met IT-ontwikkeltrajecten
+* Kennis en ervaring van technologieen als hadoop, Spark, airflow
+* Kennis en ervaring van programeer- en analysetalen zoals SQL, Python, Scala
+* Kennis en ervaring van data lake, data warehousing
+* Kennis en ervaring van ETL processen, data modellering
+* Belangrijk is dat je onderdeel bent van een hecht informatiemanagementteam en dat je daarin proactief de samenwerking zoekt.
+
+
