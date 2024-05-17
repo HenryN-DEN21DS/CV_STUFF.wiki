@@ -41,3 +41,7 @@ Pyramide van Aitken.
 
 ### Belastingdienst queries in het duits to obtain information
 https://chatgpt.com/c/665cc367-9241-4dda-a159-194241ce9a36
+
+### Overzicht Datacatalogus / Matadata oplossingen.
+
+https://chatgpt.com/c/38e2cfc5-a5bc-4073-9000-cd9683dd8c99
