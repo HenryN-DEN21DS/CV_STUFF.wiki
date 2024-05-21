@@ -8,9 +8,13 @@ https://chatgpt.com/c/33f4b808-2c3c-4062-87e0-18543b8cfe53
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/f84a8a49-847a-491a-baf9-e045e61af966)
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/676b9788-67d9-41dc-8552-000d776f8849)
 
-
 ### Overzicht Architectuur Concepten
 https://chatgpt.com/c/c12e4080-8671-4949-9069-3a900cfa231a
+
+### Enkele perspektieven op het fenomeen Verticale Data Architectuur.
+* https://chatgpt.com/c/db330064-df76-44b4-9d75-0e5cf144ccd8
+
+***
 
 ### Datamodellerings overzicht
 https://chatgpt.com/c/8407be04-5105-4896-840a-1ed6c1d2d807
@@ -20,8 +24,9 @@ https://chatgpt.com/c/8407be04-5105-4896-840a-1ed6c1d2d807
 
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/65f82101-d6bc-4ed7-becc-415263a37622)
 
-### Enkele perspektieven op het fenomeen Verticale Data Architectuur.
-* https://chatgpt.com/c/db330064-df76-44b4-9d75-0e5cf144ccd8
+### UML in detail uitgewerkt in een githut
+
+https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Github-Source-UML-interpretatie-en-poging-tot-wegwijs-maken
 
 ### Spark, Apache Airflow, Scala
 https://chatgpt.com/c/4f184b02-7ce5-4843-b066-5cc5aa10ddd9
