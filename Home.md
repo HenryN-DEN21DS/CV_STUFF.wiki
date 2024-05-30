@@ -22,7 +22,7 @@ Cybersecurity threads opgelost.
 
 Research (Mastery).
 OCI Datascience - Premier league analysis 
-https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/OCI-Datascience-omgeving-%E2%80%90-Analyse-Premier-League-%E2%80%90
+* https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/OCI-Datascience-omgeving-%E2%80%90-Analyse-Premier-League-%E2%80%90
 
 Teasers
 
