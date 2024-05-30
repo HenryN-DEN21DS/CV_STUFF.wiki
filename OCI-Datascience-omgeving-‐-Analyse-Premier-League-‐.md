@@ -1,4 +1,4 @@
-Oracle Cloud data analysis informs two Premier League awards
+# Oracle Cloud data analysis informs two Premier League awards
 Season’s Most Improbable Comeback and Most Powerful Goal winners determined from data crunched from all 380 matches.
 
 Rob Preston | May 21, 2024
@@ -13,6 +13,8 @@ Most Improbable Comeback is one of two end-of-season awards the Premier League a
 Bournemouth takes home the Most Improbable Comeback trophy, for their 4-3 come-from-behind win on their home pitch on March 13. Equally stunning was the season’s Most Powerful Goal, for which Aston Villa winger Moussa Diaby takes home the trophy for his laser strike against Wolverhampton on March 30.
 
 To arrive at the award winners, the Premier League partnered with Oracle, which deployed a data scientist to analyze the massive amounts of match data using several cutting-edge OCI services. What follows is a behind-the-scenes look at that analysis.
+
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/64c92a54-3925-4212-a792-0a6a85d5de79)
 
 Most Improbable Comeback: How it’s calculated
 The Oracle data scientist, Brian Macdonald, arrived at candidates for this Premier League team award using the Win Probability statistic, a third-party stat that calculates the chance of a team securing a win or draw in each match by simulating the remainder of the match 100,000 times.
