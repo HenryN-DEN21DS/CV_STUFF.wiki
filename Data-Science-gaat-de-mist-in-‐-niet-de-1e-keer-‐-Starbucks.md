@@ -16,6 +16,8 @@ Medewerkers zeggen dat klanten daardoor langer moeten wachten op hun beker, want
 Dat schrijft persbureau Bloomberg 
 (https://www.bloomberg.com/news/features/2024-05-29/starbucks-wait-times-jump-after-changing-work-algorithm-staffers-say).
 
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/26fe28b5-c78f-4eb7-95bc-b86bf24b5d22)
+
 Uit cijfers van dataleverancier Technomic zou blijken dat 8 procent van de klanten van Starbucks tussen de vijftien en dertig minuten op zijn drankje moet wachten.
 
 
