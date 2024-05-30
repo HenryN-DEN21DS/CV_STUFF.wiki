@@ -20,6 +20,9 @@ Welcome to the wiki CV_STUFF in the cloud !
 Cybersecurity threads opgelost.
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Aktuele-cybersecurtiy-threats
 
+Research (Mastery).
+OCI Datascience - Premier league analysis 
+
 Teasers
 
 ![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/304ec67e-ea43-44c4-9285-e34fbc38aeca)
