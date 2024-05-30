@@ -77,3 +77,5 @@ OCI Data Science’s drag-and-drop data integration and preparation tools make i
 Macdonald also used [Oracle Analytics Cloud](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acsgs/what-is-oracle-analytics-cloud.html) to present a complete leaderboard for each award, allowing him to re-sort the data based on different criteria—say, to include Most Powerful Goal candidates for shots that occurred within the 18-yard box or narrow the analysis to players on a certain team.
 
 Oracle Analytics Cloud provides a complete set of tools for deriving and sharing data insights. The platform lets analysts visualize any data findings, on any device. It also lets users ingest, profile, and cleanse data using a variety of algorithms, as well as aggregate data and then run ML models at scale
+
+Source: Source: https://www.oracle.com/premier-league/awards-analytics/?source=:em:nw:mt::::RC_WWMK200429P00044C00183:NSL400350038&elq_mid=255418&sh=19221392131822882213150185208&cmid=WWMK200429P00044C00183
