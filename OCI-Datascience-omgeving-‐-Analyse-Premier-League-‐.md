@@ -51,6 +51,8 @@ In all, the analysis took in billions of data points from all 380 matches to cal
 
 “Connecting to the APIs of the two data providers was probably the most complicated part, because we had to work through the normal first-time authentication steps,” Macdonald says. “As soon as I got those working, it's just running the same commands over and over again. The rest was easy.”
 
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/f37c94f9-029a-4c90-887c-d0e39466d775)
+
 Diagram of architecture used to calculate stats awards
 Oracle data scientists used the above architecture to calculate the awards.
 The OCI environment has been producing the results for the two end-of-season Premier League for the last three seasons, refreshing the leader boards and dashboards for each award after every match. The preliminary results were used on social media to help promote these special events and goals throughout the season, while keeping the leading candidates secret.
