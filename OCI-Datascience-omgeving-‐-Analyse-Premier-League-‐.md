@@ -25,6 +25,8 @@ Using [OCI Data Science Service](https://www.oracle.com/data-science/data-scienc
 
 For the Most Improbable Comeback winner, Bournemouth, OCI Data Science determined that Luton had a 97.6% win probability at 49:44 in the second half, the highest percentage of any team during the season that went on to lose the match. At this point Bournemouth had only a 0.4% chance of winning.
 
+![image](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/4a3f6513-d69e-454c-a7fc-daa51e310d08)
+
 Table tracking goals for AFC Bournemouth and Luton Town
 
 Most Improbable Comeback Win % chart between AFC Bournemouth and Luton Town
