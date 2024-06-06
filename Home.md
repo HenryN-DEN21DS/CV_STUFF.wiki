@@ -1,6 +1,6 @@
 Welcome to the wiki CV_STUFF in the cloud !
 
-***  Interactieve Mastery *** 
+***  Interactieve Mastery Topics *** 
 
 *** Aktuelle ontwikkeling IAM concepten/architectuur design uitdiepen, is ondergesneeuwed in de topics ***
 
