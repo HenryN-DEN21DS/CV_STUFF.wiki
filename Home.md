@@ -4,7 +4,7 @@ Welcome to the wiki CV_STUFF in the cloud !
 
 https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Interactieve-Mastery
 
-*** Aktuelle ontwikkeling IAM concepten/architectuur design uitdiepen, is ondergesneeuwed in de topics ***
+*** Aktuelle ontwikkeling IAM concepten/architectuur design uitdiepen, meer details ***
 
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/IAM---IDP---UAM-topics
 
