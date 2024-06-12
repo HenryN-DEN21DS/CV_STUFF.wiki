@@ -8,7 +8,7 @@ https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Interactieve-Mastery
 
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/IAM---IDP---UAM-topics
 
-*** Prep pagina's m.b.t. BOK en doel
+*** Prep pagina's m.b.t. BOK en doel = Data Architect
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Sources---BOK-als-prep-voor-event
 
 * https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Data-Architect-(VNR%E2%80%9063247)
