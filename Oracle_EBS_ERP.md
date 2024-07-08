@@ -1,6 +1,7 @@
 # Oracle EBS 
 
 EBS in Overzicht (https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Oracle-EBS-details---Overview)
+EBS docu home oracle OCI. - https://www.oracle.com/nl/applications/ebusiness/
 
 ###  **Version/Release/Support Overzicht**
 
