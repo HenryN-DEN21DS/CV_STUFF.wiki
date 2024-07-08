@@ -1,6 +1,5 @@
-Oracle EBS 
+# Oracle EBS 
 
-# EBS in chat GPT overzicht met logischopvolgende vragen
 EBS in Overzicht (https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Oracle-EBS-details---Overview)
 
 ###  **Version/Release/Support Overzicht**
