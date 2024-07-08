@@ -6,12 +6,12 @@ Oracle E-Business Suite (EBS) is a comprehensive suite of integrated business ap
 _**Oracle EBS consists of several product families, each designed to address specific business needs:**_
 
 ### Financial Management:
-Oracle General Ledger
-Oracle Payables
-Oracle Receivables
-Oracle Cash Management
-Oracle Assets
-Oracle Financials for the Americas, Asia/Pacific, and Europe
+* Oracle General Ledger
+* Oracle Payables
+* Oracle Receivables
+* Oracle Cash Management
+* Oracle Assets
+* Oracle Financials for the Americas, Asia/Pacific, and Europe
 
 ## Human Capital Management (HCM):
 Oracle Human Resources
