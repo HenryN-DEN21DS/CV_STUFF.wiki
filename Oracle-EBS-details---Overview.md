@@ -132,16 +132,13 @@ The workflow engine automates and manages business processes within Oracle EBS.
 It supports the creation, execution, and monitoring of business workflows.
 Security Architecture:
 
-Oracle EBS provides a comprehensive security model, including user authentication, role-based access control, and data encryption.
-Single Sign-On (SSO) and Oracle Internet Directory (OID) integration enhance security and user management.
-Deployment Configurations
-Single Node Deployment:
-
-All tiers (client, application, and database) are deployed on a single machine.
-Suitable for smaller implementations with fewer users.
-Multi-Node Deployment:
-
-Each tier is deployed on separate machines or clusters for improved performance and scalability.
+### Oracle EBS provides 
+* a comprehensive security model, including user authentication, role-based access control, and data encryption.
+* Single Sign-On (SSO) and Oracle Internet Directory (OID) integration enhance security and user management.
+* Deployment Configurations; 
+*** Single Node Deployment:** All tiers (client, application, and database) are deployed on a single machine.
+ Suitable for smaller implementations with fewer users.
+*** Multi-Node Deployment:** Each tier is deployed on separate machines or clusters for improved performance and scalability.
 Commonly used in larger implementations with higher performance and availability requirements.
 High Availability (HA) and Disaster Recovery (DR):
 
