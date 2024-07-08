@@ -57,7 +57,7 @@ Comprehensive Reporting: Offers extensive reporting and analytics capabilities t
 
 ### **Technical Architecture**
 Oracle EBS architecture is based on a multi-tiered structure:
-* **Client Tier: **Consists of the web browser interface used by end-users.
+* **Client Tier: Consists of the web browser interface used by end-users.
 * **Application Tier: Hosts the application logic and processes, including forms, concurrent processing, and web services.**
 * **Database Tier: Houses the Oracle Database, which stores all the application data.**
 
