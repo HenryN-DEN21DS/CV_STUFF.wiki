@@ -74,19 +74,22 @@ Oracle EBS architecture is based on a multi-tiered structure:
 
 ### Benefits
 *** Efficiency:** Streamlines business processes and improves operational efficiency.
-* **Accuracy: **Enhances data accuracy and reduces redundancy.
+***Accuracy: **Enhances data accuracy and reduces redundancy.
 *** Compliance:** Helps organizations maintain regulatory compliance through robust audit trails and reporting tools.
-* **Visibility**: Provides real-time visibility into business performance and operations.
+***Visibility**: Provides real-time visibility into business performance and operations.
+
 Popular Versions
 Oracle EBS R12: One of the most widely used versions, with significant enhancements over previous releases.
 Oracle EBS 12.2: The latest major release, offering new features such as online patching and improved user experience.
-Common Use Cases
-Financial management and reporting
-Human resources and payroll management
-Supply chain and inventory management
-Manufacturing process control
-Project and portfolio management
-Customer relationship and service management
+
+### Common Use Cases
+* Financial management and reporting
+* Human resources and payroll management
+* Supply chain and inventory management
+* Manufacturing process control
+* Project and portfolio management
+* Customer relationship and service management
+
 Oracle EBS is a powerful tool that helps organizations streamline their business processes, improve efficiency, and gain valuable insights into their operations.
 
 EBS architectuur in detail
