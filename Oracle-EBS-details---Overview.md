@@ -64,17 +64,19 @@ Oracle EBS architecture is based on a multi-tiered structure:
 ### Deployment Options
 **Oracle EBS can be deployed in several ways:**
 
-On-Premises: Traditional deployment on the organization’s own servers.
-Cloud: Oracle offers EBS on Oracle Cloud Infrastructure (OCI) for greater flexibility and reduced infrastructure management.
-Hybrid: Combination of on-premises and cloud deployment to leverage the benefits of both environments.
-Upgrades and Patches
-Oracle regularly releases updates, patches, and new versions of EBS to introduce new features, enhance security, and ensure compatibility with new technologies.
+*** On-Premises:** Traditional deployment on the organization’s own servers.
+*** Cloud:** Oracle offers EBS on Oracle Cloud Infrastructure (OCI) for greater flexibility and reduced infrastructure management.
+* **Hybrid:** Combination of on-premises and cloud deployment to leverage the benefits of both environments.
+
+### LCM - Upgrades and Patches
+* Oracle regularly releases updates, patches, and 
+* new versions of EBS to introduce new features, enhance security, and ensure compatibility with new technologies.
 
 ### Benefits
-Efficiency: Streamlines business processes and improves operational efficiency.
-Accuracy: Enhances data accuracy and reduces redundancy.
-Compliance: Helps organizations maintain regulatory compliance through robust audit trails and reporting tools.
-Visibility: Provides real-time visibility into business performance and operations.
+*** Efficiency:** Streamlines business processes and improves operational efficiency.
+* **Accuracy: **Enhances data accuracy and reduces redundancy.
+*** Compliance:** Helps organizations maintain regulatory compliance through robust audit trails and reporting tools.
+* **Visibility**: Provides real-time visibility into business performance and operations.
 Popular Versions
 Oracle EBS R12: One of the most widely used versions, with significant enhancements over previous releases.
 Oracle EBS 12.2: The latest major release, offering new features such as online patching and improved user experience.
