@@ -1,5 +1,8 @@
 Oracle EBS 
 
+# EBS in chat GPT overzicht met logischopvolgende vragen
+EBS in Overzicht
+
 ###  **Version/Release/Support Overzicht**
 
 * https://orahow.com/check-version-of-oracle-e-business-suite/
