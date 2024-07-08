@@ -55,7 +55,7 @@ Customization: Highly customizable to meet the specific needs of different busin
 Comprehensive Reporting: Offers extensive reporting and analytics capabilities to support decision-making.
 * **Globalization:** Supports multi-currency, multi-language, and multi-organization functionality, making it suitable for global enterprises.
 
-### **Technical Architecture**
+### Technical Architecture
 Oracle EBS architecture is based on a multi-tiered structure:
 * **Client Tier: Consists of the web browser interface used by end-users.
 * **Application Tier: Hosts the application logic and processes, including forms, concurrent processing, and web services.**
