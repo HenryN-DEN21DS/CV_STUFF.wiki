@@ -11,3 +11,6 @@ Oracle EBS
 
 ### Funktionaliteit EBS: 
 **Procurement (https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Funktionaliteit-EBS-Procurements)**
+
+## EBS Datamodel
+EBS Datamodel (
