@@ -49,11 +49,11 @@ _**Oracle EBS consists of several product families, each designed to address spe
 * Oracle iProcurement
 
 ## Key Features
-* **Integration:** EBS provides seamless integration across different business functions and processes, enabling a unified business view.
-Customization: Highly customizable to meet the specific needs of different businesses.
-* **Scalability**: Can scale to meet the needs of small, medium, and large enterprises.
-Comprehensive Reporting: Offers extensive reporting and analytics capabilities to support decision-making.
-* **Globalization:** Supports multi-currency, multi-language, and multi-organization functionality, making it suitable for global enterprises.
+* Integration: EBS provides seamless integration across different business functions and processes, enabling a unified business view.
+* Customization: Highly customizable to meet the specific needs of different businesses.
+* Scalability: Can scale to meet the needs of small, medium, and large enterprises.
+* Comprehensive Reporting: Offers extensive reporting and analytics capabilities to support decision-making.
+* Globalization: Supports multi-currency, multi-language, and multi-organization functionality, making it suitable for global enterprises.
 
 ### Technical Architecture
 Oracle EBS architecture is based on a multi-tiered structure:
