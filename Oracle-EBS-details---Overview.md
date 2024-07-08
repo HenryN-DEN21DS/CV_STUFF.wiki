@@ -14,39 +14,39 @@ _**Oracle EBS consists of several product families, each designed to address spe
 * Oracle Financials for the Americas, Asia/Pacific, and Europe
 
 ## Human Capital Management (HCM):
-Oracle Human Resources
-Oracle Payroll
-Oracle Self-Service Human Resources (SSHR)
-Oracle iRecruitment
-Oracle Time and Labor
+* Oracle Human Resources
+* Oracle Payroll
+* Oracle Self-Service Human Resources (SSHR)
+* Oracle iRecruitment
+* Oracle Time and Labor
 
 ## Supply Chain Management (SCM):
-Oracle Inventory
-Oracle Order Management
-Oracle Purchasing
-Oracle Advanced Supply Chain Planning
-Oracle Logistics
+* Oracle Inventory
+* Oracle Order Management
+* Oracle Purchasing
+* Oracle Advanced Supply Chain Planning
+* Oracle Logistics
 
 ## Manufacturing:
-Oracle Work in Process
-Oracle Bill of Materials
-Oracle Quality
-Oracle Engineering
+* Oracle Work in Process
+* Oracle Bill of Materials
+* Oracle Quality
+* Oracle Engineering
 
 ## Project Management:
-Oracle Projects
-Oracle Project Costing
-Oracle Project Billing
+* Oracle Projects
+* Oracle Project Costing
+* Oracle Project Billing
 
 ### Customer Relationship Management (CRM):
-Oracle Sales
-Oracle Marketing
-Oracle Service
+* Oracle Sales
+* Oracle Marketing
+* Oracle Service
 
 ### Procurement:
-Oracle Procurement Contracts
-Oracle Sourcing
-Oracle iProcurement
+* Oracle Procurement Contracts
+* Oracle Sourcing
+* Oracle iProcurement
 
 Key Features
 **Integration:** EBS provides seamless integration across different business functions and processes, enabling a unified business view.
