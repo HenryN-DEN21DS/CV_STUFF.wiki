@@ -16,4 +16,4 @@ EBS in Overzicht (https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Oracle-EBS-det
 **Procurement (https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Funktionaliteit-EBS-Procurements)**
 
 ## EBS Datamodel
-EBS Datamodel (
+EBS Datamodel (https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/het-datamodel-van-EBS)
