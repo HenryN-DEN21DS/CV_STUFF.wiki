@@ -8,3 +8,6 @@ Oracle EBS
 ### BI voor EBS/Fusionware
 * OTBI  (https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/OTBI)
 * OAS/OAC
+
+### Funktionaliteit EBS: 
+**Procurement (https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Funktionaliteit-EBS-Procurements)**
