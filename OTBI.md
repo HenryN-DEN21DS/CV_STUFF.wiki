@@ -43,7 +43,7 @@ OAS/OAC: Heeft een bredere gebruikersbasis en is gericht op organisaties van ver
 Kortom, OTBI is specifiek ontworpen voor het analyseren van transactionele gegevens binnen Oracle Cloud Applications, terwijl OAS/OAC een bredere focus heeft en meer algemene BI- en analysemogelijkheden biedt voor organisaties, ongeacht hun gegevensbronnen en implementatiemodellen.
 
 Welke tooling kun je onderscheiden in OTBI
-ChatGPT
+
 Binnen Oracle Transactional Business Intelligence (OTBI) zijn er verschillende toolingcomponenten die worden gebruikt voor het analyseren en presenteren van transactionele gegevens. Enkele van deze belangrijke toolingcomponenten zijn:
 
 Rapportontwerper: De rapportontwerper in OTBI stelt gebruikers in staat om rapporten te maken en aan te passen op basis van de beschikbare gegevens. Gebruikers kunnen velden selecteren, filters toepassen, berekeningen maken en grafieken toevoegen om de gewenste inzichten te verkrijgen.
@@ -60,8 +60,8 @@ Beveiligings- en toegangscontroletooling: OTBI bevat ook tooling voor beveiligin
 
 Samengevat biedt OTBI een uitgebreide set van toolingcomponenten waarmee gebruikers transactionele gegevens kunnen analyseren, rapporteren en presenteren op een manier die aansluit bij hun specifieke behoeften en gebruiksscenario's.
 
-in welk tool ontwikkel je de sematische layer in OTBI
-ChatGPT
+## In welk tool ontwikkel je de sematische layer in OTBI
+
 In Oracle Transactional Business Intelligence (OTBI) wordt de semantische laag ontwikkeld met behulp van de "Subject Areas" of "Data Models".
 
 Subject Areas: Subject Areas in OTBI zijn vooraf gedefinieerde verzamelingen van gerelateerde gegevensvelden die zijn georganiseerd op een logische manier om gebruikers te helpen bij het maken van rapporten en analyses. Deze subject areas fungeren als de semantische laag waarin de zakelijke logica is ingebed en waaruit gebruikers hun rapporten kunnen bouwen. Ze bieden een gestandaardiseerde manier om toegang te krijgen tot gegevens en bevatten vaak vooraf gedefinieerde berekeningen en metingen die relevant zijn voor specifieke bedrijfsprocessen.
@@ -69,41 +69,6 @@ Subject Areas: Subject Areas in OTBI zijn vooraf gedefinieerde verzamelingen van
 Data Models: Data Models in OTBI zijn meer geavanceerde tools waarmee gebruikers hun eigen aangepaste gegevensmodellen kunnen maken en beheren voor rapportage en analyse. Met behulp van de Data Modeler-tool kunnen gebruikers tabellen en velden selecteren uit de beschikbare gegevensbronnen en deze organiseren en relateren op basis van hun specifieke analysebehoeften. Ze kunnen ook aangepaste berekeningen, aggregaties en filters toevoegen om de gegevens te modelleren op een manier die relevant is voor hun bedrijfsscenario's.
 
 Over het algemeen kunnen zowel Subject Areas als Data Models worden gebruikt om de semantische laag te ontwikkelen in OTBI, afhankelijk van de behoeften van de gebruiker en de complexiteit van de analyses die worden uitgevoerd. Deze semantische lagen spelen een cruciale rol bij het bieden van een gestandaardiseerde en begrijpelijke manier voor gebruikers om toegang te krijgen tot en te werken met de gegevens in OTBI.
-
-Pre-employmentscreening
-ChatGPT
-Pre-employment screening is het proces waarbij werkgevers verschillende achtergrondcontroles en onderzoeken uitvoeren voordat ze een nieuwe medewerker in dienst nemen. Het doel van pre-employment screening is om de geschiktheid van kandidaten voor een bepaalde functie te beoordelen, risico's te beperken en de integriteit van de organisatie te beschermen. Deze screening kan verschillende aspecten van een kandidaat evalueren, waaronder:
-
-Werkverleden: Verificatie van eerdere werkervaring, functietitels, datums van tewerkstelling en prestaties bij vorige werkgevers.
-
-Opleiding: Verificatie van academische referenties, diploma's, certificaten en behaalde graden.
-
-Strafblad: Controle van eventuele criminele veroordelingen, arrestaties of openstaande juridische kwesties.
-
-Kredietgeschiedenis: Controle van de kredietgeschiedenis van een kandidaat, vooral relevant voor functies waarin financiële verantwoordelijkheid een rol speelt.
-
-Identiteitsverificatie: Controle van identiteitsdocumenten zoals paspoorten of rijbewijzen om de identiteit van de kandidaat te verifiëren.
-
-Drugstesten: Het uitvoeren van drugstesten om te controleren op drugsgebruik dat onverenigbaar kan zijn met de functie of het bedrijfsbeleid.
-
-Referenties: Het opvragen van referenties van eerdere werkgevers of andere relevante contacten om inzicht te krijgen in het gedrag en de prestaties van de kandidaat.
-
-Pre-employment screening kan variëren afhankelijk van de branche, het type functie en de specifieke eisen van de werkgever. Het doel is altijd om risico's te minimaliseren en ervoor te zorgen dat de gekozen kandidaat betrouwbaar, geschikt en geschikt is voor de functie. Het is belangrijk dat werkgevers zich houden aan de wet- en regelgeving met betrekking tot privacy en antidiscriminatie bij het uitvoeren van pre-employment screening.
-
-
-
-
-
-CAO TSO Schaal Salarisschaal - 8
-ChatGPT
-De salarisschaal in een Collectieve Arbeidsovereenkomst (CAO) voor de sector Transport en Logistiek (TSO) kan variëren afhankelijk van verschillende factoren, waaronder de specifieke functie, ervaring en regio. Salarisschalen worden vaak uitgedrukt in bruto maandsalarissen en kunnen worden onderverdeeld in verschillende salarisschalen of treden.
-
-Als je specifiek vraagt naar schaal 8 binnen de CAO TSO, dan kan ik je daar geen exact antwoord op geven zonder meer specifieke informatie. In de context van een CAO zou "schaal 8" verwijzen naar een bepaalde loonschaal of salaristrede, maar de exacte bedragen zouden moeten worden bepaald door de specifieke CAO-tekst die geldt voor de desbetreffende werkgever of sector.
-
-Om het exacte salarisniveau voor schaal 8 binnen de CAO TSO te bepalen, raad ik aan om de geldende CAO-tekst te raadplegen of contact op te nemen met de HR-afdeling van het bedrijf waarin je geïnteresseerd bent, omdat salarissen kunnen variëren afhankelijk van onder andere de functie, ervaring en regio.
-
-
-
 
 
 
