@@ -6,5 +6,5 @@ Oracle EBS
 * https://www.ictportal.nl/onderwerpen/enterprise-resource-planning/erp-pakketten/oracle-ebs
 
 ### BI voor EBS/Fusionware
-OTBI  (https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/OTBI)
-OAS/OAC
+* OTBI  (https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/OTBI)
+* OAS/OAC
