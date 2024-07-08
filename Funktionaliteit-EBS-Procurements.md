@@ -1,5 +1,5 @@
-Procurement domain
-ChatGPT
+# Procurement domain
+
 The procurement domain refers to the processes and activities involved in acquiring goods, services, or works from an external source, often via a tendering or competitive bidding process. Procurement is a crucial function in both public and private sector organizations, ensuring that the organization obtains the necessary resources in the most efficient and cost-effective manner.
 
 Key Aspects of Procurement
