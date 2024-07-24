@@ -1,5 +1,7 @@
 Welcome to the wiki CV_STUFF in the cloud !
 
+![image](https://github.com/user-attachments/assets/4c567680-c85d-4ddf-8a7a-0bec12cfa015)
+
 ***  Interactieve Mastery Topics *** 
 
 https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/Interactieve-Mastery
