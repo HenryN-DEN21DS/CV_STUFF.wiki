@@ -15,6 +15,9 @@
         henry-niessen). IT Central Station. An Exalogic Review as IFSAA Virtualisation platform.
 * 2015   Ghostwriter: Oracle TRC implementation EMC style (Oracle Open World Sept 2015) (Principal Consultant VX Healthcare Solutions).
 * 2014   Ghostwriter: Oracle TRC in genetic research Muenke disease (Oracle Open World Okt 2014). 
+* 2014  
+![image](https://github.com/user-attachments/assets/d9f0e6bc-17ed-44c4-a4da-656a57ed2a7f)
+
 * 2013   Oracle BI/DWH Competence development plan (Ciber NL, Principal Consultant BI/DWH)
 * 2013   VGG Data Warehouse 2.0 (with awesome Storage Solution, key to parallel processing and throughput gain). 
 * 2012   Ghostwriter: BI projecten Ciber NL voor Ciber International voor de Gartner BI Summit
