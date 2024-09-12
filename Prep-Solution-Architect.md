@@ -1,4 +1,5 @@
 <img width="440" alt="image" src="https://github.com/user-attachments/assets/3c1730f0-1401-4ec6-94a4-29ad566181f8">
+<img width="451" alt="image" src="https://github.com/user-attachments/assets/be9d8427-60ae-4ed5-b76b-4db2a9abe6e0">
 TOGAF ADM , Architectural Development Method
 
 <img width="449" alt="image" src="https://github.com/user-attachments/assets/c99a5677-d9d1-4b2b-a9d6-57abd6ef5894">
