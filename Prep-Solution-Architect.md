@@ -48,9 +48,10 @@ Het TRM biedt een algemene structuur voor het classificeren van IT-diensten en -
 Structuur van het TRM:
 
 ### Het TRM is opgebouwd uit drie lagen:
-Application Software: Applicaties die de bedrijfsprocessen ondersteunen.
-Application Platform: Onderliggende platformservices die nodig zijn om de applicaties te ondersteunen.
-Communications Infrastructure: Netwerk- en communicatiecomponenten die zorgen voor connectiviteit tussen systemen.
+* 1. Application Software: Applicaties die de bedrijfsprocessen ondersteunen.
+* 1. Application Platform: Onderliggende platformservices die nodig zijn om de applicaties te ondersteunen.
+* 1. Communications Infrastructure: Netwerk- en communicatiecomponenten die zorgen voor connectiviteit tussen systemen.
+
 Belangrijkste Componenten:
 
 Platform Services: Dit zijn generieke diensten die door het platform worden geleverd, zoals besturingssystemen, databasebeheer, beveiligingsdiensten, en middleware.
