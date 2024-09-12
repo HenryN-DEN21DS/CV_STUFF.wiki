@@ -7,6 +7,8 @@ Technisch referentie model
 
 <img width="469" alt="image" src="https://github.com/user-attachments/assets/010a9e96-7593-48fa-871e-7bc2cb581229">
 <img width="708" alt="image" src="https://github.com/user-attachments/assets/d089a814-fac9-40a1-a89f-ec6dd3cfa4f8">
+<img width="443" alt="image" src="https://github.com/user-attachments/assets/d9c7db3e-b18b-44b5-bcb3-200ba95002fc">
+
 
 1. What is TOGAF?
 TOGAF is a framework developed by The Open Group, which provides a detailed method and set of supporting tools for developing an enterprise architecture. It helps organizations design IT infrastructure that is aligned with their business goals.
