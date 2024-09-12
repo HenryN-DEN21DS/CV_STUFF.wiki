@@ -41,13 +41,13 @@ TOGAF is a robust framework that helps organizations develop a well-structured e
 
 De TOGAF Technical Reference Model (TRM) is een van de kerncomponenten van TOGAF en dient als een generiek, high-level model dat architecten kunnen gebruiken als basis voor het ontwikkelen van meer specifieke technische architecturen binnen hun organisatie. Het TRM biedt een standaardindeling en gemeenschappelijke terminologie voor IT-systemen, waarmee architecten een gemeenschappelijk kader krijgen voor het structureren van technologieën en componenten.
 
-Details van het TOGAF Technical Reference Model (TRM):
+## Details van het TOGAF Technical Reference Model (TRM):
 Doel van het TRM:
 
 Het TRM biedt een algemene structuur voor het classificeren van IT-diensten en -functies. Het helpt bij het identificeren van de basisdiensten die een IT-infrastructuur moet bieden om applicaties te ondersteunen en bedrijfsdoelen te realiseren.
 Structuur van het TRM:
 
-Het TRM is opgebouwd uit drie lagen:
+### Het TRM is opgebouwd uit drie lagen:
 Application Software: Applicaties die de bedrijfsprocessen ondersteunen.
 Application Platform: Onderliggende platformservices die nodig zijn om de applicaties te ondersteunen.
 Communications Infrastructure: Netwerk- en communicatiecomponenten die zorgen voor connectiviteit tussen systemen.
