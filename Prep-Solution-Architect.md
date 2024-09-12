@@ -4,6 +4,9 @@ TOGAF ADM , Architectural Development Method
 <img width="449" alt="image" src="https://github.com/user-attachments/assets/c99a5677-d9d1-4b2b-a9d6-57abd6ef5894">
 Technisch referentie model 
 
+<img width="469" alt="image" src="https://github.com/user-attachments/assets/010a9e96-7593-48fa-871e-7bc2cb581229">
+
+
 1. What is TOGAF?
 TOGAF is a framework developed by The Open Group, which provides a detailed method and set of supporting tools for developing an enterprise architecture. It helps organizations design IT infrastructure that is aligned with their business goals.
 
