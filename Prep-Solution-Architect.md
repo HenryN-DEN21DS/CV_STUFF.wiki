@@ -78,6 +78,8 @@ Flexibiliteit: Kan worden aangepast aan de specifieke behoeften van een organisa
 Samenvatting:
 Het TOGAF TRM biedt een generieke, aanpasbare structuur voor het ontwikkelen van technologiearchitecturen. Het dient als een gids voor het identificeren van essentiële diensten en componenten, waardoor architecten beter in staat zijn om een robuuste en geïntegreerde technische infrastructuur te ontwikkelen die de bedrijfsdoelen ondersteunt.
 
+## Integrated Information Infrastructure Reference Model (III-RM)
+
 Het Integrated Information Infrastructure Reference Model (III-RM) is een van de referentiemodellen binnen TOGAF, specifiek ontworpen om een standaardstructuur te bieden voor het ontwikkelen van informatie-infrastructuren die bedrijfsprocessen en informatiestromen ondersteunen. Het III-RM richt zich met name op de integratie van informatie en applicaties binnen een onderneming.
 
 Details van het Integrated Information Infrastructure Reference Model (III-RM):
