@@ -8,6 +8,7 @@ Technisch referentie model
 <img width="469" alt="image" src="https://github.com/user-attachments/assets/010a9e96-7593-48fa-871e-7bc2cb581229">
 <img width="708" alt="image" src="https://github.com/user-attachments/assets/d089a814-fac9-40a1-a89f-ec6dd3cfa4f8">
 <img width="443" alt="image" src="https://github.com/user-attachments/assets/d9c7db3e-b18b-44b5-bcb3-200ba95002fc">
+<img width="485" alt="image" src="https://github.com/user-attachments/assets/78941834-43e8-42a8-acc0-e5d27833e500">
 
 
 1. What is TOGAF?
