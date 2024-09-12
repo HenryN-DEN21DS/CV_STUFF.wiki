@@ -17,7 +17,7 @@ Data/informatie "in transit" altijd encrypted zowel SFTP als Data verkeer over T
 
 ![ODI_FIAB_ROLLEN_SOLL IST](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/dd15b889-39bb-498d-8257-bde8a6128e44)
 <b> OFSAA ODI,ING Group; SOLL IST Matrix IAM privilegestoewijzing vertaling van group naar rol (metadata in de applicatie). Doel 
-beheer van IAM/IID en cdaas (continous delivery) via Avkesa </b>
+beheer van IAM/IID en cdaas (continous delivery) via Aveksa </b>
 <BR><BR>
 <b>Lowell 2017 - 2023 (Essen Duitsland) (vanaf de 2020 "private cloud Vodaphone Frankfurt).  </b>
 (Project "Palmira one Bi") DWH Solution Architect / later Oracle Solution Architect
