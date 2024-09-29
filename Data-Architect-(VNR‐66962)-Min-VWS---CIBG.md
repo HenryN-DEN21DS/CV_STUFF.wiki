@@ -33,7 +33,7 @@ Data architectuur richt zich op het beschrijven van de aanwezige en benodigde da
 
  
 
-Meer specifiek gaat het om de volgende werkzaamheden:
+## Meer specifiek gaat het om de volgende werkzaamheden:
 
 Modellering van het CIBG-brede datalandschap op conceptueel en functioneel niveau;
 * aandacht voor data definities (in een CIBG-brede begrippenlijst), data governance en data en metadata management;
@@ -50,11 +50,11 @@ Het samen met ander stakeholders ontwikkelen en uitdragen van een visie en kader
 ### De architect voert de volgende hoofdactiviteiten uit:
 
 **Verbinding en ontwikkeling:** legt de verbinding in het ontwikkelen en operationaliseren van data-architectuur in de totale CIBG-organisatie. Het CIBG beschikt over veel data en heeft op veel aspecten van Data Management al voorzieningen.
-Zoekt draagvlak op executive niveau bij alle (business)afdelingen en draagt de data-architectuur actief uit, zowel binnen als buiten CIBG. Geeft richting aan en ondersteunt ontwikkel- en beheerteams en haalt feedback op. Zorgt dat data-architectuur in de hele organisatie op een hoog niveau komt;
-**Architectuurontwikkeling:** begeleidt het architectuurproces om van de huidige situatie naar de gewenste situatie te komen. Definieert daarbij roadmaps, de gaps en ontwikkelt de transitie die deze gaps moet dichten;
-**Besturing:** zorgt er met het Architectuur Team samen voor dat de juiste architectuurbeslissingen worden genomen en uitgevoerd, die bijdragen aan benodigde verandering en de gewenste situatie;
+Zoekt draagvlak op executive niveau bij alle (business)afdelingen en draagt de data-architectuur actief uit, zowel binnen als buiten CIBG. Geeft richting aan en ondersteunt ontwikkel- en beheerteams en haalt feedback op. Zorgt dat data-architectuur in de hele organisatie op een hoog niveau komt; <BR>
+**Architectuurontwikkeling:** begeleidt het architectuurproces om van de huidige situatie naar de gewenste situatie te komen. Definieert daarbij roadmaps, de gaps en ontwikkelt de transitie die deze gaps moet dichten; <BR>
+**Besturing:** zorgt er met het Architectuur Team samen voor dat de juiste architectuurbeslissingen worden genomen en uitgevoerd, die bijdragen aan benodigde verandering en de gewenste situatie; <BR>
 **Communicatie:** zorgt ervoor dat alle aspecten van de data-architectuur effectief worden gecommuniceerd;
-Geeft vanuit de afdeling CIO Office binnen de CIBG-organisatie de juiste (wettelijke en ethische) kaders mee op het gebied van data-architectuur. Bewaakt de kaders binnen deze data-architectuur.
+Geeft vanuit de afdeling CIO Office binnen de CIBG-organisatie de juiste (wettelijke en ethische) kaders mee op het gebied van data-architectuur. Bewaakt de kaders binnen deze data-architectuur. <BR>
 **Strategievorming: ** draagt bij aan de CIBG-businessstrategieën en zorgt daarbij voor een vertaling van de enterprise-architectuur (EA) en de alignment met de IT-strategie. In het geval van de data-architectuur betekent dit bijvoorbeeld om mede vorm te geven aan ambities rond ‘datagedreven werken’;
 Persoonlijkheid
 
