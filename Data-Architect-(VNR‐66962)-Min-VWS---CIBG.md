@@ -55,8 +55,8 @@ Zoekt draagvlak op executive niveau bij alle (business)afdelingen en draagt de d
 **Besturing:** zorgt er met het Architectuur Team samen voor dat de juiste architectuurbeslissingen worden genomen en uitgevoerd, die bijdragen aan benodigde verandering en de gewenste situatie; <BR>
 **Communicatie:** zorgt ervoor dat alle aspecten van de data-architectuur effectief worden gecommuniceerd;
 Geeft vanuit de afdeling CIO Office binnen de CIBG-organisatie de juiste (wettelijke en ethische) kaders mee op het gebied van data-architectuur. Bewaakt de kaders binnen deze data-architectuur. <BR>
-**Strategievorming: ** draagt bij aan de CIBG-businessstrategieën en zorgt daarbij voor een vertaling van de enterprise-architectuur (EA) en de alignment met de IT-strategie. In het geval van de data-architectuur betekent dit bijvoorbeeld om mede vorm te geven aan ambities rond ‘datagedreven werken’;
-Persoonlijkheid
+**Strategievorming:** draagt bij aan de CIBG-businessstrategieën en zorgt daarbij voor een vertaling van de enterprise-architectuur (EA) en de alignment met de IT-strategie. In het geval van de data-architectuur betekent dit bijvoorbeeld om mede vorm te geven aan ambities rond ‘datagedreven werken’;
+Persoonlijkheid <BR>
 
 De architect is een verbinder, teamplayer en inspirator die acteert met geduld en begrip en sensitiviteit voor stakeholders en met gevoel bij besluitvormingsprocessen en belangen. Creëert draagvlak, is communicatief sterk en weet met politiek gevoelige situaties om te gaan. Begrijpt de CIBG-omgeving, vindt deze interessant en kan daarin effectief meebewegen. Iemand met ambitie, visie, creativiteit en kennis van zaken.
 
