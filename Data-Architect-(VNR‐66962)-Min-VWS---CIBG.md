@@ -7,19 +7,14 @@ Onderwerp: Data Architect rol
 
 Hi Rene,
 
- 
-
 Hoe is het met je?
-
- 
-
 Ik was benieuwd of jij mij wellicht uit de brand kan helpen met onderstaande aanvraag
 
  
 
 Ik hoor het graag!
 
-Data Architect (VNR-66962)
+### Data Architect (VNR-66962)
 
 Voor onze opdrachtgever Ministerie van Volksgezondheid Welzijn en Sport zijn we opzoek naar een Data Architect
 
@@ -70,16 +65,16 @@ De architect heeft grondige kennis van de inhoud van architectuur in het algemee
 
 De architect is in staat om vanuit data-architectuur holistisch te denken en daarnaast managementleden coachend in de noodzakelijke veranderingen te begeleiden. Van belang is de kwaliteit om op directieniveau rapport te kunnen maken. Heeft een goed ontwikkelde communicatiestijl en is omgevingssensitief.
 
-Functie-eisen
+### Functie-eisen
 
 Info over Help voor Functie-eisen
 
-Kandidaat beschikt over WO werk- en denkniveau
-﻿Kandidaat beschikt over minimaal zeven jaar ervaring als data - architect 
+* Kandidaat beschikt over WO werk- en denkniveau
+* ﻿Kandidaat beschikt over minimaal zeven jaar ervaring als data - architect 
 Additionele voorkeuren
 
-Functie-wensen
+### Functie-wensen
 
-Ervaring met de belangrijkste componenten van registerbeheer: zaaksystemen, documentmanagement inclusief archivering en je weet deze te plaatsen in relatie tot Data-architectuur
-Kennis en ervaring heeft met systeemintegratie: van architectuurstijlen tot implementatie zoals Service Oriented Architecture, servicebussen en integratiepatronen
+* Ervaring met de belangrijkste componenten van registerbeheer: zaaksystemen, documentmanagement inclusief archivering en je weet deze te plaatsen in relatie tot Data-architectuur
+* Kennis en ervaring heeft met systeemintegratie: van architectuurstijlen tot implementatie zoals Service Oriented Architecture, servicebussen en integratiepatronen
 Onderkant formulier
