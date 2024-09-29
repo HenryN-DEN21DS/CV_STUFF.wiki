@@ -1,6 +1,6 @@
 Het CIBG is een uitvoeringsorganisatie die valt onder het Ministerie van Volksgezondheid, Welzijn en Sport (VWS). Het CIBG houdt zich bezig met de uitvoering van administratieve en registratieve taken in de zorg. Enkele van hun verantwoordelijkheden zijn:
 
-Het acronym_** CIBG **_staat voor _** Centraal Informatiepunt Beroepen Gezondheidszorg.**_ Dit was de oorspronkelijke betekenis, toen het vooral gericht was op de registratie van beroepen in de zorg. Inmiddels is het CIBG uitgegroeid tot een breder uitvoeringsorgaan binnen het ministerie van Volksgezondheid, Welzijn en Sport (VWS) met meer taken, maar de naam is behouden.
+Het acronym  **CIBG** staat voor **Centraal Informatiepunt Beroepen Gezondheidszorg.** Dit was de oorspronkelijke betekenis, toen het vooral gericht was op de registratie van beroepen in de zorg. Inmiddels is het CIBG uitgegroeid tot een breder uitvoeringsorgaan binnen het ministerie van Volksgezondheid, Welzijn en Sport (VWS) met meer taken, maar de naam is behouden.
 
 ### Taken van CIBG
 
