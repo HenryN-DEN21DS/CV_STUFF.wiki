@@ -18,7 +18,7 @@ Het CIBG beheert het Landelijk Implantatenregister, waarin gegevens van medische
 * **Meldpunt Medicijnen**
 Het beheren van het Meldpunt Medicijnen, waar burgers en zorgverleners problemen met medicijnen kunnen melden, zoals bijwerkingen of kwaliteitsproblemen.
 
-* Vergunningverlening en registratie voor zorginstellingen
+* **Vergunningverlening en registratie voor zorginstellingen**
 Het CIBG is betrokken bij de registratie en vergunningverlening van zorginstellingen en beroepsgroepen. Dit omvat bijvoorbeeld de erkenning van zorgaanbieders voor de Wet langdurige zorg (Wlz).
 
 * **Uittreksels en certificaten**
