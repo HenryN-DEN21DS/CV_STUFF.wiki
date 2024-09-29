@@ -6,10 +6,10 @@ Het acronym_** CIBG **_staat voor _** Centraal Informatiepunt Beroepen Gezondhei
 
 Het CIBG voert een breed scala aan taken uit in opdracht van het Ministerie van Volksgezondheid, Welzijn en Sport (VWS). Hieronder een overzicht van de belangrijkste taken van het CIBG:
 
-* ** Beheer van het BIG-register**
+* **Beheer van het BIG-register**
 In het BIG-register worden zorgverleners geregistreerd die bevoegd zijn om hun beroep in de zorg uit te oefenen, zoals artsen, fysiotherapeuten en apothekers. Het CIBG houdt toezicht op deze registratie om de kwaliteit en veiligheid in de zorg te waarborgen.
 
-* ** Donorregister**
+* **Donorregister**
 Het beheren van het Donorregister, waarin mensen kunnen vastleggen of zij na hun overlijden organen willen doneren. Het CIBG zorgt voor een correcte registratie en toegankelijkheid van deze gegevens voor betrokkenen.
 
 * **Landelijk Implantatenregister**
