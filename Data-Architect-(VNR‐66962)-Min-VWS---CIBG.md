@@ -55,16 +55,18 @@ Zoekt draagvlak op executive niveau bij alle (business)afdelingen en draagt de d
 **Besturing:** zorgt er met het Architectuur Team samen voor dat de juiste architectuurbeslissingen worden genomen en uitgevoerd, die bijdragen aan benodigde verandering en de gewenste situatie; <BR>
 **Communicatie:** zorgt ervoor dat alle aspecten van de data-architectuur effectief worden gecommuniceerd;
 Geeft vanuit de afdeling CIO Office binnen de CIBG-organisatie de juiste (wettelijke en ethische) kaders mee op het gebied van data-architectuur. Bewaakt de kaders binnen deze data-architectuur. <BR>
-**Strategievorming:** draagt bij aan de CIBG-businessstrategieën en zorgt daarbij voor een vertaling van de enterprise-architectuur (EA) en de alignment met de IT-strategie. In het geval van de data-architectuur betekent dit bijvoorbeeld om mede vorm te geven aan ambities rond ‘datagedreven werken’;
+**Strategievorming:** draagt bij aan de CIBG-businessstrategieën en zorgt daarbij voor een vertaling van de enterprise-architectuur (EA) en de alignment met de IT-strategie. In het geval van de data-architectuur betekent dit bijvoorbeeld om mede vorm te geven aan ambities rond ‘datagedreven werken’;<BR>
+
 Persoonlijkheid <BR>
 
-De architect is een verbinder, teamplayer en inspirator die acteert met geduld en begrip en sensitiviteit voor stakeholders en met gevoel bij besluitvormingsprocessen en belangen. Creëert draagvlak, is communicatief sterk en weet met politiek gevoelige situaties om te gaan. Begrijpt de CIBG-omgeving, vindt deze interessant en kan daarin effectief meebewegen. Iemand met ambitie, visie, creativiteit en kennis van zaken.
+* De architect is een verbinder, teamplayer en inspirator die acteert met geduld en begrip en sensitiviteit voor stakeholders en met gevoel bij besluitvormingsprocessen en belangen. Creëert draagvlak, is communicatief sterk en weet met politiek gevoelige situaties om te gaan. Begrijpt de CIBG-omgeving, vindt deze interessant en kan daarin effectief meebewegen. Iemand met ambitie, visie, creativiteit en kennis van zaken. <BR>
 
-De architect heeft oog voor kwaliteit, is goed in planning en bewaking, houdt gemakkelijk overzicht en kan goed en snel kan schakelen met stakeholders. Hij heeft tevens een ambitieuze visie op het gebied van architectuur en is in staat deze in heldere taal over te brengen aan onder andere de business.
+* De architect heeft oog voor kwaliteit, is goed in planning en bewaking, houdt gemakkelijk overzicht en kan goed en snel kan schakelen met stakeholders. Hij heeft tevens een ambitieuze visie op het gebied van architectuur en is in staat deze in heldere taal over te brengen aan onder andere 
+de business. <BR>
 
-De architect heeft grondige kennis van de inhoud van architectuur in het algemeen en is tegelijkertijd in staat om verbinding met de business te maken. Kan concreet en toegankelijk uitleggen wat het probleem is, wat ervoor nodig is om dat probleem op te lossen en vervolgens ook zelf een tastbare bijdrage leveren aan die oplossing.
+* De architect heeft grondige kennis van de inhoud van architectuur in het algemeen en is tegelijkertijd in staat om verbinding met de business te maken. Kan concreet en toegankelijk uitleggen wat het probleem is, wat ervoor nodig is om dat probleem op te lossen en vervolgens ook zelf een tastbare bijdrage leveren aan die oplossing. <BR>
 
-De architect is in staat om vanuit data-architectuur holistisch te denken en daarnaast managementleden coachend in de noodzakelijke veranderingen te begeleiden. Van belang is de kwaliteit om op directieniveau rapport te kunnen maken. Heeft een goed ontwikkelde communicatiestijl en is omgevingssensitief.
+* De architect is in staat om vanuit data-architectuur holistisch te denken en daarnaast managementleden coachend in de noodzakelijke veranderingen te begeleiden. Van belang is de kwaliteit om op directieniveau rapport te kunnen maken. Heeft een goed ontwikkelde communicatiestijl en is omgevingssensitief. <BR>
 
 ### Functie-eisen
 
