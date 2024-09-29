@@ -1,15 +1,12 @@
 Van: Anna Lisa Santema | Circle8 <anna-lisa.santema@circle8.nl>
 Verzonden: vrijdag 27 september 2024 10:50
 Aan: Rene de Jongh <Rene.de.Jongh@i-b-s.nl>
-Onderwerp: Data Architect rol
-
+**Onderwerp: Data Architect rol**
  
-
 Hi Rene,
 
 Hoe is het met je?
 Ik was benieuwd of jij mij wellicht uit de brand kan helpen met onderstaande aanvraag
-
  
 
 Ik hoor het graag!
@@ -30,7 +27,7 @@ Info over Help voor Functie-omschrijving
 
 De data-architect (hierna: de architect) geeft uitvoering aan de ingezette koers van het CIBG en helpt om de CIBG architectuur samen met een team van andere architecten naar een hoger niveau te brengen. De architect heeft de taak om de opgaven waar CIBG voor staat in samenhang te vertalen naar de CIBG data-architectuur. De architect rapporteert aan de enterprise architect.
 
-Er liggen bij CIBG voldoende uitdagingen op het gebied van de vertaling van de business naar de techniek. De architect dient daar een grote bijdrage aan te leveren. Er lopen diverse initiatieven en programma’s waar de architect verantwoordelijkheid voor heeft, dan wel een belangrijke rol bij speelt. Voorbeelden hiervan zijn het inrichten van een architecturaal solutioning-proces, het ontwikkelen en implementeren van herbruikbare bouwblokken en de realisatie van de CIBG-landschapsvisie. Hierbij ligt de primaire focus op het CIBG brede (meta)datamanagement.
+Er liggen bij [CIBG](https://github.com/HenryN-DEN21DS/CV_STUFF/wiki/CIBG-uitvoeringsorganisatie-VWS) voldoende uitdagingen op het gebied van de vertaling van de business naar de techniek. De architect dient daar een grote bijdrage aan te leveren. Er lopen diverse initiatieven en programma’s waar de architect verantwoordelijkheid voor heeft, dan wel een belangrijke rol bij speelt. Voorbeelden hiervan zijn het inrichten van een architecturaal solutioning-proces, het ontwikkelen en implementeren van herbruikbare bouwblokken en de realisatie van de CIBG-landschapsvisie. Hierbij ligt de primaire focus op het CIBG brede (meta)datamanagement.
 
 Data architectuur richt zich op het beschrijven van de aanwezige en benodigde data(structuren) en voorzieningen waarmee data wordt beheerd en gebruikt. Daarbij wordt vanuit de principes van onder meer NORA gewerkt.
 
