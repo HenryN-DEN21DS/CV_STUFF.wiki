@@ -1,5 +1,7 @@
 Welcome to the wiki CV_STUFF in the cloud !
 
+<img width="420" alt="image" src="https://github.com/user-attachments/assets/ed19ce2f-18c7-49b3-be90-ce6be4f78d45">
+
 ![image](https://github.com/user-attachments/assets/4c567680-c85d-4ddf-8a7a-0bec12cfa015)
 
 ***  Interactieve Mastery Topics *** 
