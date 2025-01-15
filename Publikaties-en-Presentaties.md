@@ -9,6 +9,8 @@
         https://www.peerspot.com/products/informatica-powercenter-reviews?review_id=2997957
 * 2022  Ghostwriter: Diverse presentaties van Dictu datadiensten (Datahub, DSWO en CDCI) tijdens de innovatiemiddagen. 
 * 2021  Leerlijn Data Solution Specialist in KWIV (Dictu Leren & Ontwikkelen)(openstelling in leerportal) (https://www.rijksorganisatieodi.nl/kwiv) 
+        Als beloning zie screenshot
+<img width="568" alt="image" src="https://github.com/user-attachments/assets/dde80fe2-d29e-47d8-b98b-7020064616ef" />        
 * 2016  Oracle Exadata as OFSAA technology platform. (IT Central Station).
 * 2016  "We Were Able To Decommission Blade Servers, All Of Which Are Now Running On Exalogic "
        (https://www.itcentralstation.com/product_reviews/oracle-exalogic-review-37240-by-henry-niessen?tid=um-uca-post&id=oracle-exalogic-review-37240by- 
