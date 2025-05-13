@@ -55,3 +55,24 @@ Teasers
 <BR><BR>
 <BR><BR>
 ![image](https://github.com/user-attachments/assets/2461993b-1140-4455-abee-047b0c047689)
+
+The Content
+
+* OFSAA 8.X KYC Functional Training
+* OFSAA 8.X ECM Functional Training
+* OFS AML Express Edition
+* OFSAA 8.X Creating ECM Workflow with PMF SC
+* OFSAA 8.X Customer Screening
+* OFSAA 8.x Asset & Liability Management
+* OFSAA NEW FEATURES 8.0.7 SCSAA New Features Implementation Profitability/Fund Transfer Pricing 8.0.7
+* OFSAA Hedge Management
+* OFSAA 8.x Implementation Basel
+* OFSAA 8.x Insurance IFRS 17 Analyzer
+* OFSAA 8.x Insurance IFRS 17 Analyzer
+* OFSAA Basel Regulatory Capital
+* OFSAA LRM: Liquidity Risk Management
+* OFSAA LLFP: Loan Loss Forecasting & Provisioning
+* OFSAA 8.x Implementation Financial Crime and Compliance Mgt Found
+* OFSAA 8.x Implementation Profitability/Fund Transfer Pricing
+* OFSAA 8.x Implementation Liquidity Risk Management
+* OFSAA 8.x Loan Loss Forecasting and Provisioning (LLFP)
