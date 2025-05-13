@@ -51,5 +51,7 @@ Teasers
 ![2023_IIQ_IAM_IDP_Solution](https://github.com/HenryN-DEN21DS/CV_STUFF/assets/82203621/d6e6eb5e-b5a4-4830-950c-5e6017bed93a)
 * Schets Usage of Kerberos, AID en IIQ to create an start for a enterprise solution. Problem governmental planning Kerberos will be deployed at the beginning of 2026. (OCt-Dec 2023)
 <BR><BR>
-**Financial Service analytical Apps. ING (2015-2016), Datafoundation by Datalake en ODI ETL solutions (ODI 11 CD_package, CDCI, Serena Dymensions)**
+* Financial Service analytical Apps. ING (2015-2016), Datafoundation by Datalake en ODI ETL solutions (ODI 11 CD_package, CDCI, Serena Dymensions)
+<BR><BR>
+<BR><BR>
 ![image](https://github.com/user-attachments/assets/2461993b-1140-4455-abee-047b0c047689)
