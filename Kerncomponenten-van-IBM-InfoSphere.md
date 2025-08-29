@@ -36,9 +36,10 @@ Metadata- en governance repository, vaak gebruikt voor lineage en impactanalyse.
 
 ## InfoSphere MDM (Master Data Management)
 
-Beheer van kerngegevens (klant, product, leverancier, etc.).
+* Beheer van kerngegevens (klant, product, leverancier, etc.).
 
-## InfoSphere Streams (tegenwoordig in IBM Cloud Pak for Data geïntegreerd)
+## InfoSphere Streams 
+* (tegenwoordig in IBM Cloud Pak for Data geïntegreerd)
 
 ## Realtime analytics op streaming data.
 
