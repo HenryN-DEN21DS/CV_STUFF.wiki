@@ -8,15 +8,15 @@ IBM InfoSphere is een suite van data integration- en data governance-producten. 
 
 ### Bevat o.a.:
 
-### DataStage → ETL (Extract, Transform, Load).
+* ### DataStage → ETL (Extract, Transform, Load).
 
-### QualityStage → datakwaliteit en opschoning.
+* ### QualityStage → datakwaliteit en opschoning.
 
-### Information Analyzer → profiling & datakwaliteit monitoren.
+* ### Information Analyzer → profiling & datakwaliteit monitoren.
 
-### Business Glossary → metadata- en begrippenbeheer.
+* ### Business Glossary → metadata- en begrippenbeheer.
 
-### FastTrack → vertaling van business rules naar ETL-flows.
+* ### FastTrack → vertaling van business rules naar ETL-flows.
 
 ## InfoSphere Data Architect
 
