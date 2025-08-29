@@ -20,7 +20,7 @@ IBM InfoSphere is een suite van data integration- en data governance-producten. 
 
 ## InfoSphere Data Architect
 
-Tool voor data modellering en integratie met metadata repositories.
+* Tool voor data modellering en integratie met metadata repositories.
 
 ## InfoSphere Optim
 
