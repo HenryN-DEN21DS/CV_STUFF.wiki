@@ -18,33 +18,33 @@ IBM InfoSphere is een suite van data integration- en data governance-producten. 
 
 ### FastTrack → vertaling van business rules naar ETL-flows.
 
-InfoSphere Data Architect
+## InfoSphere Data Architect
 
 Tool voor data modellering en integratie met metadata repositories.
 
-InfoSphere Optim
+## InfoSphere Optim
 
 Data lifecycle management: archivering, test data management, privacy (masking).
 
-InfoSphere Guardium (soms apart gelabeld)
+## InfoSphere Guardium (soms apart gelabeld)
 
 Data security en compliance: auditing, monitoring, bescherming van gevoelige data.
 
-InfoSphere Information Governance Catalog (IGC)
+## InfoSphere Information Governance Catalog (IGC)
 
 Metadata- en governance repository, vaak gebruikt voor lineage en impactanalyse.
 
-InfoSphere MDM (Master Data Management)
+## InfoSphere MDM (Master Data Management)
 
 Beheer van kerngegevens (klant, product, leverancier, etc.).
 
-InfoSphere Streams (tegenwoordig in IBM Cloud Pak for Data geïntegreerd)
+## InfoSphere Streams (tegenwoordig in IBM Cloud Pak for Data geïntegreerd)
 
-Realtime analytics op streaming data.
+## Realtime analytics op streaming data.
 
-InfoSphere Federation Server
+## InfoSphere Federation Server
 
-Virtuele data-integratie: query’s uitvoeren over meerdere databronnen alsof het één is.
+## Virtuele data-integratie: query’s uitvoeren over meerdere databronnen alsof het één is.
 
 🔄 Tegenwoordig
 
