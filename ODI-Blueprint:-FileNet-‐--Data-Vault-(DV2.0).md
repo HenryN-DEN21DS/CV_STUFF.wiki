@@ -1,5 +1,3 @@
-# ODI Blueprint: FileNet -> Data Vault (DV2.0)
-
 ## Overview
 This blueprint describes an ODI-based ETL pattern to load FileNet metadata (Oracle source) into a Data Vault.
 
