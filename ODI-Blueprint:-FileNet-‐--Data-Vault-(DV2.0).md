@@ -66,3 +66,6 @@ WHEN NOT MATCHED THEN
 INSERT (HUB_DOCUMENT_HASHKEY, DOCUMENT_NATURAL_ID, LOAD_DATE, RECORD_SOURCE)
 VALUES (S.HUB_DOCUMENT_HASHKEY, S.DOCUMENT_NATURAL_ID, SYSTIMESTAMP, 'FILENET');
 
+<img width="791" height="295" alt="filenet_datavault_diagram" src="https://github.com/user-attachments/assets/5bc8ad08-5c9d-4cd7-92bf-3f1bec652739" />
+
+
