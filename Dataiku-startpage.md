@@ -2,7 +2,7 @@ Dataiku is een van de meest gebruikte platforms om data science, machine learnin
 
 Ik zet hieronder een uitgebreid overzicht voor je neer, met wat Dataiku is, waar je het voor gebruikt, hoe het technisch werkt, en hoe je een headstart kunt maken.
 
-🔎 Wat is Dataiku?
+## 🔎 Wat is Dataiku?
 
 Dataiku DSS (Data Science Studio) is een end-to-end data platform dat organisaties helpt om:
 
@@ -18,27 +18,27 @@ Governance & security rond AI en data te organiseren.
 
 Kort gezegd: Dataiku combineert de werelden van ETL, BI, ML, en AI governance in één tool.
 
-⚙️ Architectuur & Technologie
+## ⚙️ Architectuur & Technologie
 
 Een paar kernpunten om te begrijpen:
 
-Data Connectors
+### Data Connectors
 
 Kan verbinding maken met vrijwel alles: SQL databases (Oracle, Snowflake, PostgreSQL, BigQuery), bestanden (CSV, Excel, Parquet), data lakes (S3, ADLS), API’s, Hadoop/Spark clusters, enz.
 
-Data Preparation (Visual Recipes)
+### Data Preparation (Visual Recipes)
 
 Low-code data wrangling: joinen, filteren, groeperen, verrijken, dedupliceren.
 
 Alles wordt omgezet in onderliggende SQL of Spark code (je hoeft dus niet altijd zelf te coderen).
 
-Code Notebooks
+### Code Notebooks
 
 Ondersteunt Python, R, SQL, PySpark, Julia.
 
 Ideaal voor advanced analytics en ML.
 
-Machine Learning
+### Machine Learning
 
 AutoML: met een wizard kun je modellen trainen en vergelijken.
 
@@ -46,7 +46,7 @@ Integratie met scikit-learn, TensorFlow, XGBoost.
 
 Modellogging en explainability ingebouwd.
 
-Deployment / Ops
+### Deployment / Ops
 
 API Deployer: ML-modellen beschikbaar maken als API.
 
@@ -54,13 +54,14 @@ Scenario’s (geplande jobs) om pipelines en rapportages te automatiseren.
 
 Integratie met CI/CD en GIT.
 
-Collaboration
+### Collaboration
 
 Teams kunnen samen in één project werken met versiebeheer, documentatie en dashboards.
 
 Business users kunnen rapporten en eenvoudige modellen maken, terwijl data scientists dieper kunnen coderen.
 
-🚀 Waar begin je? (Headstart Plan)
+
+## 🚀 Waar begin je? (Headstart Plan)
 1. Conceptueel begrip
 
 📘 Lees de Dataiku Academy
