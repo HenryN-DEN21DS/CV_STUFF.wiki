@@ -79,3 +79,34 @@ The Content
 ``
 ## * Nieuwe ster aan ETL firnament Apache Airflow
 https://github.com/apache/airflow?utm_source=chatgpt.com
+
+welke distributie / versie van Apache Airflow (pip, broncode, container). 
+Hieronder een paar opties + waar je het kunt downloaden / installeren:
+
+🌐 Waar Apache Airflow downloaden / installeren
+
+Via PyPI (pip)
+Dit is de meest gebruikte manier:
+
+pip install "apache-airflow[extra_opties]==<versie>" --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-<versie>/constraints-<py-versie>.txt"
+
+
+Meer info hierover vind je in de officiële Airflow doc’s. 
+Apache Airflow
+
+* Vanuit de broncode (source)
+Je kunt de officiële bronpakketten downloaden van de Apache-distributiedirectory. 
+[Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/installation/installing-from-sources.html?utm_source=chatgpt.com)
+
+Bijvoorbeeld op de Apache-archiefsite: je vindt daar oudere of specifieke versies: 
+archive.apache.org
+
+* ### GitHub
+De Airflow-code staat open op GitHub bij de Apache Airflow repo. 
+[GitHub](https://github.com/apache/airflow?utm_source=chatgpt.com)
+
+Airflow Installer (tool)
+Er bestaat een handige installatie-tool (airflow-installer) die een virtuele omgeving aanmaakt en Airflow installeert:
+
+pip install airflow-installer  
+airflow-installer
