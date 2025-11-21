@@ -77,5 +77,5 @@ The Content
 * OFSAA 8.x Implementation Liquidity Risk Management
 * OFSAA 8.x Loan Loss Forecasting and Provisioning (LLFP)
 ``
-## * Nieuw ster aan ETL firnament Apache Airflow
+## * Nieuwe ster aan ETL firnament Apache Airflow
 https://github.com/apache/airflow?utm_source=chatgpt.com
