@@ -1,4 +1,5 @@
 Welcome to the wiki CV_STUFF in the cloud !
+<img width="758" height="762" alt="image" src="https://github.com/user-attachments/assets/f249d68b-c00a-4d39-ae02-4fe6dddec994" />
 
 <img width="420" alt="image" src="https://github.com/user-attachments/assets/ed19ce2f-18c7-49b3-be90-ce6be4f78d45">
 
